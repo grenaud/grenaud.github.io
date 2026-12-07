@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Blessed are the devout, for they shall inherit the earth."
-date:   2026-10-06  00:00:00 +0200
+date:   2026-10-06  12:00:00 +0200
 categories: demography
 ---
 
