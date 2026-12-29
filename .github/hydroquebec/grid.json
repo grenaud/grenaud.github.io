@@ -1,0 +1,4827 @@
+{
+ "meta": {
+  "title": "Simplified geography of Quebec's bulk grid",
+  "as_of": "2026-12-29",
+  "crs": "WGS84 (EPSG:4326), lon/lat",
+  "attribution": "Line, substation and plant geometry © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "conventions": {
+   "mw_export": "MW from Quebec to the neighbor",
+   "mw_import": "MW from the neighbor to Quebec",
+   "line_ends": "from/to are substation ids, or border:<tie id> for a border crossing",
+   "status_values": [
+    "in_service",
+    "in_service_forced_outage"
+   ]
+  },
+  "wind_note": "Larger wind farm areas only; about 620 MW of smaller farms in service are not listed."
+ },
+ "project_status": [
+  {
+   "id": "necec",
+   "name": "New England Clean Energy Connect / Appalaches-Maine",
+   "mw": 1200,
+   "status": "in service",
+   "commercial_operation": "2026-01-16",
+   "details": "Planned outages April 8-16 and November 5-17, 2026 (the second as scheduled); forced interruptions during 2026. No outage information found for December 2026.",
+   "sources": [
+    "https://www.eia.gov/todayinenergy/detail.php?id=67105",
+    "https://www.avangrid.com/w/avangrid-s-new-england-clean-energy-connect-project-is-complete-and-energized",
+    "https://acadiacenter.org/nececs-first-six-months-an-assessment/"
+   ]
+  },
+  {
+   "id": "chpe",
+   "name": "Champlain Hudson Power Express / Hertel-New York",
+   "mw": 1250,
+   "status": "commissioned, on forced outage as of 2026-12-29",
+   "commercial_operation": "2026-05-13",
+   "details": "EIA confirms commercial operation in May 2026; the exact day (May 13) is from S&P Global. NYISO lists HERTELHQ-ASTANNEX as a forced outage from 2026-12-11 11:14, scheduled return 2027-01-10 23:59; posted CHPE limit is 0 MW. Earlier outages: July 4-23 and October 12-15 (zero posted limit).",
+   "sources": [
+    "https://www.eia.gov/todayinenergy/detail.php?id=67867",
+    "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/051326-1250-mw-chpe-transmission-line-into-nyc-reaches-commercial-operation-early",
+    "https://www.nyserda.ny.gov/About/Newsroom/2026-Announcements/2026-06-16-Governor-Hochul-Celebrates-Completion-Of-Champlain-Hudson-Power-Express-Project",
+    "https://mis.nyiso.com/public/csv/os/outage-schedule.csv",
+    "http://mis.nyiso.com/public/csv/ExternalLimitsFlows/"
+   ]
+  }
+ ],
+ "substations": [
+  {
+   "id": "radisson",
+   "name": "Radisson",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -77.7376,
+   "lat": 53.7263,
+   "source": "https://www.openstreetmap.org/way/51423683"
+  },
+  {
+   "id": "lg2",
+   "name": "LG-2 (Robert-Bourassa)",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -77.5319,
+   "lat": 53.7827,
+   "source": "https://www.openstreetmap.org/way/323896233"
+  },
+  {
+   "id": "chissibi",
+   "name": "Chissibi",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -76.0091,
+   "lat": 53.7338,
+   "source": "https://www.openstreetmap.org/way/321566365"
+  },
+  {
+   "id": "lemoyne",
+   "name": "Lemoyne",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -75.0347,
+   "lat": 53.484,
+   "source": "https://www.openstreetmap.org/way/321566368"
+  },
+  {
+   "id": "tilly",
+   "name": "Tilly",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.4669,
+   "lat": 53.8725,
+   "source": "https://www.openstreetmap.org/way/177922632"
+  },
+  {
+   "id": "nemiscau",
+   "name": "Némiscau",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -76.0547,
+   "lat": 51.71,
+   "source": "https://www.openstreetmap.org/way/321722776"
+  },
+  {
+   "id": "albanel",
+   "name": "Albanel",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -75.6031,
+   "lat": 51.6713,
+   "source": "https://www.openstreetmap.org/way/218655612"
+  },
+  {
+   "id": "abitibi",
+   "name": "Abitibi",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -75.4684,
+   "lat": 49.827,
+   "source": "https://www.openstreetmap.org/way/191655861"
+  },
+  {
+   "id": "chibougamau",
+   "name": "Chibougamau",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -74.6508,
+   "lat": 49.7838,
+   "source": "https://www.openstreetmap.org/way/191476327"
+  },
+  {
+   "id": "la-verendrye",
+   "name": "La Vérendrye",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -74.9348,
+   "lat": 47.4965,
+   "source": "https://www.openstreetmap.org/way/184564045"
+  },
+  {
+   "id": "chamouchouane",
+   "name": "Chamouchouane",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -72.7099,
+   "lat": 48.666,
+   "source": "https://www.openstreetmap.org/way/171599032"
+  },
+  {
+   "id": "saguenay",
+   "name": "Saguenay",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.2867,
+   "lat": 48.3761,
+   "source": "https://www.openstreetmap.org/way/97782477"
+  },
+  {
+   "id": "micoua",
+   "name": "Micoua",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -68.7396,
+   "lat": 49.7679,
+   "source": "https://www.openstreetmap.org/way/80794228"
+  },
+  {
+   "id": "outardes",
+   "name": "Aux Outardes",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -68.6975,
+   "lat": 49.7274,
+   "source": "https://www.openstreetmap.org/way/790595231"
+  },
+  {
+   "id": "manicouagan",
+   "name": "Manicouagan",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -68.391,
+   "lat": 49.292,
+   "source": "https://www.openstreetmap.org/way/80891128"
+  },
+  {
+   "id": "arnaud",
+   "name": "Arnaud",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -66.5929,
+   "lat": 50.194,
+   "source": "https://www.openstreetmap.org/way/72838752"
+  },
+  {
+   "id": "montagnais",
+   "name": "Montagnais",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -65.7286,
+   "lat": 51.8924,
+   "source": "https://www.openstreetmap.org/way/183866276"
+  },
+  {
+   "id": "bergeronnes",
+   "name": "Bergeronnes",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -69.4678,
+   "lat": 48.3413,
+   "source": "https://www.openstreetmap.org/way/323564265"
+  },
+  {
+   "id": "perigny",
+   "name": "Périgny",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -70.3084,
+   "lat": 48.1661,
+   "source": "https://www.openstreetmap.org/way/814324943"
+  },
+  {
+   "id": "jacques-cartier",
+   "name": "Jacques-Cartier",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.7228,
+   "lat": 46.7925,
+   "source": "https://www.openstreetmap.org/way/104431364"
+  },
+  {
+   "id": "laurentides",
+   "name": "Laurentides",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.3156,
+   "lat": 46.859,
+   "source": "https://www.openstreetmap.org/way/27736159"
+  },
+  {
+   "id": "levis",
+   "name": "Lévis",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.1924,
+   "lat": 46.7071,
+   "source": "https://www.openstreetmap.org/way/96456442"
+  },
+  {
+   "id": "nicolet",
+   "name": "Nicolet",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -72.2549,
+   "lat": 46.0804,
+   "source": "https://www.openstreetmap.org/way/99787196"
+  },
+  {
+   "id": "des-cantons",
+   "name": "Des Cantons",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.9537,
+   "lat": 45.5646,
+   "source": "https://www.openstreetmap.org/relation/13076509"
+  },
+  {
+   "id": "appalaches",
+   "name": "Appalaches",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -71.397,
+   "lat": 46.1344,
+   "source": "https://www.openstreetmap.org/way/201247095"
+  },
+  {
+   "id": "monteregie",
+   "name": "Montérégie",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -72.713,
+   "lat": 45.4989,
+   "source": "https://www.openstreetmap.org/way/322402551"
+  },
+  {
+   "id": "hertel",
+   "name": "Hertel",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.4289,
+   "lat": 45.4096,
+   "source": "https://www.openstreetmap.org/way/33144100"
+  },
+  {
+   "id": "chateauguay",
+   "name": "Châteauguay",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.8699,
+   "lat": 45.254,
+   "source": "https://www.openstreetmap.org/way/129284212"
+  },
+  {
+   "id": "chenier",
+   "name": "Chénier",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -74.06,
+   "lat": 45.5879,
+   "source": "https://www.openstreetmap.org/way/92676944"
+  },
+  {
+   "id": "grand-brule",
+   "name": "Grand-Brûlé",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -74.5662,
+   "lat": 46.0605,
+   "source": "https://www.openstreetmap.org/way/176786165"
+  },
+  {
+   "id": "judith-jasmin",
+   "name": "Judith-Jasmin",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.7244,
+   "lat": 45.7175,
+   "source": "https://www.openstreetmap.org/way/637681518"
+  },
+  {
+   "id": "duvernay",
+   "name": "Duvernay",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.6722,
+   "lat": 45.6626,
+   "source": "https://www.openstreetmap.org/way/110303217"
+  },
+  {
+   "id": "bout-de-lile",
+   "name": "Bout-de-l'Île",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.526,
+   "lat": 45.6654,
+   "source": "https://www.openstreetmap.org/way/961152437"
+  },
+  {
+   "id": "boucherville",
+   "name": "Boucherville",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.3655,
+   "lat": 45.6009,
+   "source": "https://www.openstreetmap.org/way/34252628"
+  },
+  {
+   "id": "carignan",
+   "name": "Carignan",
+   "kind": "735kV",
+   "kv": 735,
+   "province": "QC",
+   "lon": -73.1568,
+   "lat": 45.9725,
+   "source": "https://www.openstreetmap.org/relation/11990161"
+  },
+  {
+   "id": "radisson-dc",
+   "name": "Radisson converter",
+   "kind": "converter",
+   "kv": 450,
+   "province": "QC",
+   "lon": -77.7459,
+   "lat": 53.7254,
+   "source": "https://www.openstreetmap.org/way/909011110"
+  },
+  {
+   "id": "nicolet-dc",
+   "name": "Nicolet converter",
+   "kind": "converter",
+   "kv": 450,
+   "province": "QC",
+   "lon": -72.2487,
+   "lat": 46.0797,
+   "source": "https://www.openstreetmap.org/way/909010599"
+  },
+  {
+   "id": "des-cantons-dc",
+   "name": "Des Cantons converter",
+   "kind": "converter",
+   "kv": 450,
+   "province": "QC",
+   "lon": -71.9502,
+   "lat": 45.5625,
+   "source": "https://www.openstreetmap.org/relation/13076508",
+   "note": "Existing HVDC station on the Phase I/II line. HQT 2016 lists only Radisson and Nicolet (QC) and Sandy Pond (NE) as active terminals; treat Des Cantons as a pass-through point."
+  },
+  {
+   "id": "appalaches-dc",
+   "name": "Appalaches converter",
+   "kind": "converter",
+   "kv": 320,
+   "province": "QC",
+   "lon": -71.395,
+   "lat": 46.1329,
+   "source": "https://www.openstreetmap.org/way/1431546495"
+  },
+  {
+   "id": "hertel-dc",
+   "name": "Hertel converter",
+   "kind": "converter",
+   "kv": 400,
+   "province": "QC",
+   "lon": -73.4289,
+   "lat": 45.4096,
+   "source": "https://www.openstreetmap.org/way/33144100",
+   "note": "Built at the Hertel substation site (La Prairie); substation coordinates used."
+  },
+  {
+   "id": "churchill-falls",
+   "name": "Churchill Falls",
+   "kind": "external",
+   "kv": 735,
+   "province": "NL",
+   "lon": -63.97,
+   "lat": 53.528,
+   "source": "https://www.openstreetmap.org/way/323166651"
+  },
+  {
+   "id": "massena",
+   "name": "Massena",
+   "kind": "external",
+   "kv": 765,
+   "province": "NY",
+   "lon": -74.835,
+   "lat": 44.92,
+   "source": "https://www.openstreetmap.org/way/142431633"
+  },
+  {
+   "id": "sandy-pond",
+   "name": "Sandy Pond",
+   "kind": "external",
+   "kv": 450,
+   "province": "MA",
+   "lon": -71.524,
+   "lat": 42.571,
+   "source": "https://www.openstreetmap.org/way/134796728"
+  },
+  {
+   "id": "lewiston",
+   "name": "Merrill Road (Lewiston)",
+   "kind": "external",
+   "kv": 320,
+   "province": "ME",
+   "lon": -70.1807,
+   "lat": 44.1567,
+   "source": "https://www.openstreetmap.org/way/1444394533",
+   "note": "Southern end of the mapped 320 kV line, which reaches the Merrill Road converter."
+  },
+  {
+   "id": "astoria",
+   "name": "Convertisseur d’Astoria",
+   "kind": "external",
+   "kv": 400,
+   "province": "NY",
+   "lon": -73.9,
+   "lat": 40.787,
+   "source": "https://www.openstreetmap.org/way/1322825083"
+  },
+  {
+   "id": "outaouais",
+   "name": "Outaouais",
+   "kind": "tie",
+   "kv": 315,
+   "province": "QC",
+   "lon": -75.446,
+   "lat": 45.6,
+   "source": "https://www.openstreetmap.org/way/168607246",
+   "note": "L'Ange-Gardien; back-to-back converters"
+  },
+  {
+   "id": "beauharnois",
+   "name": "Beauharnois",
+   "kind": "tie",
+   "kv": 230,
+   "province": "QC",
+   "lon": -73.917,
+   "lat": 45.313,
+   "source": "https://www.openstreetmap.org/way/125704539"
+  },
+  {
+   "id": "masson",
+   "name": "Masson",
+   "kind": "tie",
+   "kv": 230,
+   "province": "QC",
+   "lon": -75.422,
+   "lat": 45.544,
+   "source": "https://www.openstreetmap.org/way/843488483"
+  },
+  {
+   "id": "paugan",
+   "name": "Paugan",
+   "kind": "tie",
+   "kv": 230,
+   "province": "QC",
+   "lon": -75.937,
+   "lat": 45.807,
+   "source": "https://www.openstreetmap.org/way/106205954"
+  },
+  {
+   "id": "quyon",
+   "name": "Quyon",
+   "kind": "tie",
+   "kv": 230,
+   "province": "QC",
+   "lon": -76.198,
+   "lat": 45.544,
+   "source": "https://www.openstreetmap.org/way/169108752"
+  },
+  {
+   "id": "bryson",
+   "name": "Bryson / Cadieux",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -76.621,
+   "lat": 45.657,
+   "source": "https://www.openstreetmap.org/way/228844865",
+   "note": "OSM names the substation by the crossing Poste Cadieux; IESO calls the Quebec end Bryson."
+  },
+  {
+   "id": "rapides-des-iles",
+   "name": "Rapides-des-Îles",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -79.357,
+   "lat": 47.577,
+   "source": "https://www.openstreetmap.org/way/595665954"
+  },
+  {
+   "id": "kipawa",
+   "name": "Kipawa (Témiscamingue)",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -79.092,
+   "lat": 46.715,
+   "source": "https://www.openstreetmap.org/way/725124792"
+  },
+  {
+   "id": "cedres",
+   "name": "Les Cèdres",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -74.028,
+   "lat": 45.312,
+   "source": "https://www.openstreetmap.org/way/92549780"
+  },
+  {
+   "id": "bedford",
+   "name": "Bedford",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -72.963,
+   "lat": 45.134,
+   "source": "https://www.openstreetmap.org/way/108289079"
+  },
+  {
+   "id": "stanstead",
+   "name": "Stanstead",
+   "kind": "tie",
+   "kv": 120,
+   "province": "QC",
+   "lon": -72.114,
+   "lat": 45.021,
+   "source": "https://www.openstreetmap.org/way/105427348"
+  },
+  {
+   "id": "madawaska",
+   "name": "Madawaska",
+   "kind": "tie",
+   "kv": 315,
+   "province": "QC",
+   "lon": -68.523,
+   "lat": 47.509,
+   "source": "https://www.openstreetmap.org/way/303543538",
+   "note": "Dégelis; back-to-back converter"
+  },
+  {
+   "id": "matapedia",
+   "name": "Matapédia",
+   "kind": "tie",
+   "kv": 230,
+   "province": "QC",
+   "lon": -66.927,
+   "lat": 48.017,
+   "source": "https://www.openstreetmap.org/way/142578254"
+  }
+ ],
+ "lines": [
+  {
+   "id": "lg2--radisson",
+   "type": "ac",
+   "kv": 735,
+   "from": "lg2",
+   "to": "radisson",
+   "corridor": "James Bay",
+   "circuits": 2,
+   "refs": [
+    "7088",
+    "7089"
+   ],
+   "status": "in_service",
+   "length_km": 16,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -77.5319,
+     53.7827
+    ],
+    [
+     -77.5509,
+     53.7835
+    ],
+    [
+     -77.7376,
+     53.7263
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51424451"
+  },
+  {
+   "id": "lg2--chissibi",
+   "type": "ac",
+   "kv": 735,
+   "from": "lg2",
+   "to": "chissibi",
+   "corridor": "James Bay",
+   "circuits": 1,
+   "refs": [
+    "7060"
+   ],
+   "status": "in_service",
+   "length_km": 155,
+   "max_simplification_km": 3.3,
+   "coords": [
+    [
+     -77.5319,
+     53.7827
+    ],
+    [
+     -77.7031,
+     53.7109
+    ],
+    [
+     -77.5121,
+     53.6077
+    ],
+    [
+     -77.4875,
+     53.5259
+    ],
+    [
+     -77.3774,
+     53.4618
+    ],
+    [
+     -77.0454,
+     53.4432
+    ],
+    [
+     -76.1326,
+     53.6101
+    ],
+    [
+     -76.0091,
+     53.7338
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51522316"
+  },
+  {
+   "id": "chissibi--lemoyne",
+   "type": "ac",
+   "kv": 735,
+   "from": "chissibi",
+   "to": "lemoyne",
+   "corridor": "James Bay",
+   "circuits": 1,
+   "refs": [
+    "7057"
+   ],
+   "status": "in_service",
+   "length_km": 103,
+   "max_simplification_km": 1.4,
+   "coords": [
+    [
+     -76.0091,
+     53.7338
+    ],
+    [
+     -76.0365,
+     53.728
+    ],
+    [
+     -76.0986,
+     53.6077
+    ],
+    [
+     -76.0039,
+     53.4347
+    ],
+    [
+     -75.7351,
+     53.4331
+    ],
+    [
+     -75.5128,
+     53.4837
+    ],
+    [
+     -75.0603,
+     53.5
+    ],
+    [
+     -75.0347,
+     53.484
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/321910691"
+  },
+  {
+   "id": "tilly--lemoyne",
+   "type": "ac",
+   "kv": 735,
+   "from": "tilly",
+   "to": "lemoyne",
+   "corridor": "James Bay",
+   "circuits": 3,
+   "refs": [
+    "7054",
+    "7055",
+    "7056"
+   ],
+   "status": "in_service",
+   "length_km": 115,
+   "max_simplification_km": 0.9,
+   "coords": [
+    [
+     -73.4669,
+     53.8725
+    ],
+    [
+     -73.8466,
+     53.7153
+    ],
+    [
+     -74.0265,
+     53.6705
+    ],
+    [
+     -74.3106,
+     53.6188
+    ],
+    [
+     -74.5267,
+     53.5536
+    ],
+    [
+     -74.8214,
+     53.5377
+    ],
+    [
+     -75.0347,
+     53.484
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51427488"
+  },
+  {
+   "id": "lemoyne--albanel",
+   "type": "ac",
+   "kv": 735,
+   "from": "lemoyne",
+   "to": "albanel",
+   "corridor": "James Bay",
+   "circuits": 2,
+   "refs": [
+    "7069",
+    "7070"
+   ],
+   "status": "in_service",
+   "length_km": 217,
+   "max_simplification_km": 2.2,
+   "coords": [
+    [
+     -75.0347,
+     53.484
+    ],
+    [
+     -74.9167,
+     52.8628
+    ],
+    [
+     -74.9854,
+     52.3493
+    ],
+    [
+     -75.2145,
+     52.1464
+    ],
+    [
+     -75.2143,
+     52.0194
+    ],
+    [
+     -75.3038,
+     51.9002
+    ],
+    [
+     -75.6031,
+     51.6713
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51426634"
+  },
+  {
+   "id": "radisson--nemiscau",
+   "type": "ac",
+   "kv": 735,
+   "from": "radisson",
+   "to": "nemiscau",
+   "corridor": "James Bay",
+   "circuits": 2,
+   "refs": [
+    "7062",
+    "7063"
+   ],
+   "status": "in_service",
+   "length_km": 261,
+   "max_simplification_km": 2.2,
+   "coords": [
+    [
+     -77.7376,
+     53.7263
+    ],
+    [
+     -77.6348,
+     53.608
+    ],
+    [
+     -77.6836,
+     53.538
+    ],
+    [
+     -77.2612,
+     53.1376
+    ],
+    [
+     -77.2073,
+     52.7913
+    ],
+    [
+     -76.9024,
+     52.3931
+    ],
+    [
+     -76.2637,
+     51.9232
+    ],
+    [
+     -76.0547,
+     51.71
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51423681"
+  },
+  {
+   "id": "lg2--nemiscau",
+   "type": "ac",
+   "kv": 735,
+   "from": "lg2",
+   "to": "nemiscau",
+   "corridor": "James Bay",
+   "circuits": 1,
+   "refs": [
+    "7061"
+   ],
+   "status": "in_service",
+   "length_km": 275,
+   "max_simplification_km": 3.2,
+   "coords": [
+    [
+     -77.5319,
+     53.7827
+    ],
+    [
+     -77.7047,
+     53.7108
+    ],
+    [
+     -77.378,
+     53.4611
+    ],
+    [
+     -76.9669,
+     52.8111
+    ],
+    [
+     -76.8832,
+     52.499
+    ],
+    [
+     -76.7475,
+     52.3012
+    ],
+    [
+     -76.1408,
+     51.9595
+    ],
+    [
+     -76.0547,
+     51.71
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51436723"
+  },
+  {
+   "id": "nemiscau--albanel",
+   "type": "ac",
+   "kv": 735,
+   "from": "nemiscau",
+   "to": "albanel",
+   "corridor": "James Bay",
+   "circuits": 1,
+   "refs": [
+    "7079"
+   ],
+   "status": "in_service",
+   "length_km": 32,
+   "max_simplification_km": 0.3,
+   "coords": [
+    [
+     -76.0547,
+     51.71
+    ],
+    [
+     -76.0298,
+     51.6994
+    ],
+    [
+     -75.9177,
+     51.7029
+    ],
+    [
+     -75.8812,
+     51.6948
+    ],
+    [
+     -75.6976,
+     51.6894
+    ],
+    [
+     -75.6031,
+     51.6713
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51426632"
+  },
+  {
+   "id": "chissibi--albanel",
+   "type": "ac",
+   "kv": 735,
+   "from": "chissibi",
+   "to": "albanel",
+   "corridor": "James Bay",
+   "circuits": 1,
+   "refs": [],
+   "status": "in_service",
+   "length_km": 264,
+   "max_simplification_km": 3.6,
+   "coords": [
+    [
+     -76.0091,
+     53.7338
+    ],
+    [
+     -76.071,
+     53.5159
+    ],
+    [
+     -75.636,
+     53.1197
+    ],
+    [
+     -75.3525,
+     52.5768
+    ],
+    [
+     -75.1366,
+     52.4241
+    ],
+    [
+     -75.1439,
+     52.2065
+    ],
+    [
+     -75.4499,
+     51.9215
+    ],
+    [
+     -75.6031,
+     51.6713
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51432120",
+   "note": "OSM labels this circuit \"HQ 7078\", which duplicates the Albanel-Chibougamau number; circuit number not verified."
+  },
+  {
+   "id": "nemiscau--abitibi",
+   "type": "ac",
+   "kv": 735,
+   "from": "nemiscau",
+   "to": "abitibi",
+   "corridor": "James Bay south",
+   "circuits": 3,
+   "refs": [
+    "7080",
+    "7081",
+    "7082"
+   ],
+   "status": "in_service",
+   "length_km": 217,
+   "max_simplification_km": 1.8,
+   "coords": [
+    [
+     -76.0547,
+     51.71
+    ],
+    [
+     -76.0436,
+     51.6116
+    ],
+    [
+     -75.9204,
+     51.497
+    ],
+    [
+     -75.794,
+     51.2572
+    ],
+    [
+     -75.7281,
+     50.7859
+    ],
+    [
+     -75.5081,
+     50.3701
+    ],
+    [
+     -75.4239,
+     49.9588
+    ],
+    [
+     -75.4684,
+     49.827
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/51437343"
+  },
+  {
+   "id": "albanel--chibougamau",
+   "type": "ac",
+   "kv": 735,
+   "from": "albanel",
+   "to": "chibougamau",
+   "corridor": "James Bay south",
+   "circuits": 3,
+   "refs": [
+    "7076",
+    "7077",
+    "7078"
+   ],
+   "status": "in_service",
+   "length_km": 235,
+   "max_simplification_km": 2.1,
+   "coords": [
+    [
+     -75.6031,
+     51.6713
+    ],
+    [
+     -75.4026,
+     51.4355
+    ],
+    [
+     -75.5104,
+     51.2993
+    ],
+    [
+     -75.2138,
+     51.1257
+    ],
+    [
+     -75.2374,
+     50.9452
+    ],
+    [
+     -75.0588,
+     50.5605
+    ],
+    [
+     -75.0361,
+     50.2413
+    ],
+    [
+     -74.6508,
+     49.7838
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/191497662"
+  },
+  {
+   "id": "abitibi--chibougamau",
+   "type": "ac",
+   "kv": 735,
+   "from": "abitibi",
+   "to": "chibougamau",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7090"
+   ],
+   "status": "in_service",
+   "length_km": 62,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -75.4684,
+     49.827
+    ],
+    [
+     -75.227,
+     49.836
+    ],
+    [
+     -75.1458,
+     49.8239
+    ],
+    [
+     -75.0344,
+     49.8208
+    ],
+    [
+     -74.8656,
+     49.7558
+    ],
+    [
+     -74.6519,
+     49.7739
+    ],
+    [
+     -74.6508,
+     49.7838
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/258479684"
+  },
+  {
+   "id": "abitibi--la-verendrye",
+   "type": "ac",
+   "kv": 735,
+   "from": "abitibi",
+   "to": "la-verendrye",
+   "corridor": "James Bay south",
+   "circuits": 3,
+   "refs": [
+    "7092",
+    "7093",
+    "7094"
+   ],
+   "status": "in_service",
+   "length_km": 286,
+   "max_simplification_km": 3.2,
+   "coords": [
+    [
+     -75.4684,
+     49.827
+    ],
+    [
+     -75.7006,
+     49.3638
+    ],
+    [
+     -75.7255,
+     48.9035
+    ],
+    [
+     -75.5062,
+     48.4781
+    ],
+    [
+     -75.408,
+     47.9135
+    ],
+    [
+     -75.2088,
+     47.6234
+    ],
+    [
+     -74.9348,
+     47.4965
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/103939746"
+  },
+  {
+   "id": "chibougamau--chamouchouane",
+   "type": "ac",
+   "kv": 735,
+   "from": "chibougamau",
+   "to": "chamouchouane",
+   "corridor": "James Bay south",
+   "circuits": 3,
+   "refs": [
+    "7084",
+    "7085",
+    "7086"
+   ],
+   "status": "in_service",
+   "length_km": 195,
+   "max_simplification_km": 2.5,
+   "coords": [
+    [
+     -74.6508,
+     49.7838
+    ],
+    [
+     -74.4878,
+     49.684
+    ],
+    [
+     -74.0946,
+     49.5814
+    ],
+    [
+     -73.5248,
+     49.2556
+    ],
+    [
+     -73.3825,
+     49.1371
+    ],
+    [
+     -73.3408,
+     48.9974
+    ],
+    [
+     -72.7685,
+     48.727
+    ],
+    [
+     -72.7099,
+     48.666
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/184976790"
+  },
+  {
+   "id": "la-verendrye--chenier",
+   "type": "ac",
+   "kv": 735,
+   "from": "la-verendrye",
+   "to": "chenier",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7044"
+   ],
+   "status": "in_service",
+   "length_km": 253,
+   "max_simplification_km": 3.8,
+   "coords": [
+    [
+     -74.9348,
+     47.4965
+    ],
+    [
+     -74.811,
+     47.0077
+    ],
+    [
+     -74.8141,
+     46.2883
+    ],
+    [
+     -74.6576,
+     46.0182
+    ],
+    [
+     -74.5177,
+     46.0331
+    ],
+    [
+     -74.4076,
+     45.7975
+    ],
+    [
+     -74.2839,
+     45.7702
+    ],
+    [
+     -74.06,
+     45.5879
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/258479683"
+  },
+  {
+   "id": "la-verendrye--grand-brule",
+   "type": "ac",
+   "kv": 735,
+   "from": "la-verendrye",
+   "to": "grand-brule",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7045"
+   ],
+   "status": "in_service",
+   "length_km": 182,
+   "max_simplification_km": 1.6,
+   "coords": [
+    [
+     -74.9348,
+     47.4965
+    ],
+    [
+     -74.8101,
+     47.0076
+    ],
+    [
+     -74.8468,
+     46.8682
+    ],
+    [
+     -74.7812,
+     46.5413
+    ],
+    [
+     -74.8313,
+     46.3512
+    ],
+    [
+     -74.6572,
+     46.0187
+    ],
+    [
+     -74.5819,
+     46.0193
+    ],
+    [
+     -74.5662,
+     46.0605
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/176836249"
+  },
+  {
+   "id": "grand-brule--chenier",
+   "type": "ac",
+   "kv": 735,
+   "from": "grand-brule",
+   "to": "chenier",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7047"
+   ],
+   "status": "in_service",
+   "length_km": 78,
+   "max_simplification_km": 1.5,
+   "coords": [
+    [
+     -74.5662,
+     46.0605
+    ],
+    [
+     -74.5733,
+     46.0333
+    ],
+    [
+     -74.5173,
+     46.0337
+    ],
+    [
+     -74.4112,
+     45.9159
+    ],
+    [
+     -74.4067,
+     45.7978
+    ],
+    [
+     -74.2832,
+     45.7706
+    ],
+    [
+     -74.162,
+     45.6382
+    ],
+    [
+     -74.06,
+     45.5879
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/92697650"
+  },
+  {
+   "id": "la-verendrye--duvernay",
+   "type": "ac",
+   "kv": 735,
+   "from": "la-verendrye",
+   "to": "duvernay",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7016"
+   ],
+   "status": "in_service",
+   "length_km": 262,
+   "max_simplification_km": 4.4,
+   "coords": [
+    [
+     -74.9348,
+     47.4965
+    ],
+    [
+     -74.5208,
+     47.0334
+    ],
+    [
+     -73.8474,
+     46.5284
+    ],
+    [
+     -73.6778,
+     46.2821
+    ],
+    [
+     -73.7792,
+     46.1824
+    ],
+    [
+     -73.6551,
+     46.0715
+    ],
+    [
+     -73.8539,
+     45.8863
+    ],
+    [
+     -73.6722,
+     45.6626
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/110303288"
+  },
+  {
+   "id": "chamouchouane--jacques-cartier",
+   "type": "ac",
+   "kv": 735,
+   "from": "chamouchouane",
+   "to": "jacques-cartier",
+   "corridor": "James Bay south",
+   "circuits": 2,
+   "refs": [
+    "7024",
+    "7025"
+   ],
+   "status": "in_service",
+   "length_km": 248,
+   "max_simplification_km": 2.8,
+   "coords": [
+    [
+     -72.7099,
+     48.666
+    ],
+    [
+     -72.4659,
+     48.2461
+    ],
+    [
+     -72.4321,
+     47.571
+    ],
+    [
+     -72.3694,
+     47.4342
+    ],
+    [
+     -72.4391,
+     47.3333
+    ],
+    [
+     -72.4431,
+     47.1308
+    ],
+    [
+     -71.9473,
+     46.8079
+    ],
+    [
+     -71.7228,
+     46.7925
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/289962035"
+  },
+  {
+   "id": "chamouchouane--judith-jasmin",
+   "type": "ac",
+   "kv": 735,
+   "from": "chamouchouane",
+   "to": "judith-jasmin",
+   "corridor": "James Bay south",
+   "circuits": 1,
+   "refs": [
+    "7103"
+   ],
+   "status": "in_service",
+   "length_km": 399,
+   "max_simplification_km": 7.7,
+   "coords": [
+    [
+     -72.7099,
+     48.666
+    ],
+    [
+     -72.9773,
+     47.7918
+    ],
+    [
+     -74.056,
+     46.7211
+    ],
+    [
+     -73.6768,
+     46.282
+    ],
+    [
+     -73.78,
+     46.1822
+    ],
+    [
+     -73.6563,
+     46.0719
+    ],
+    [
+     -73.8548,
+     45.8864
+    ],
+    [
+     -73.7244,
+     45.7175
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/637681520"
+  },
+  {
+   "id": "saguenay--chamouchouane",
+   "type": "ac",
+   "kv": 735,
+   "from": "saguenay",
+   "to": "chamouchouane",
+   "corridor": "Saguenay",
+   "circuits": 1,
+   "refs": [
+    "7026"
+   ],
+   "status": "in_service",
+   "length_km": 118,
+   "max_simplification_km": 0.9,
+   "coords": [
+    [
+     -71.2867,
+     48.3761
+    ],
+    [
+     -71.5536,
+     48.3651
+    ],
+    [
+     -71.5809,
+     48.3444
+    ],
+    [
+     -71.6123,
+     48.3417
+    ],
+    [
+     -72.0024,
+     48.3696
+    ],
+    [
+     -72.2363,
+     48.4274
+    ],
+    [
+     -72.3856,
+     48.5246
+    ],
+    [
+     -72.7099,
+     48.666
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/96025016"
+  },
+  {
+   "id": "saguenay--jacques-cartier",
+   "type": "ac",
+   "kv": 735,
+   "from": "saguenay",
+   "to": "jacques-cartier",
+   "corridor": "Saguenay",
+   "circuits": 1,
+   "refs": [
+    "7018"
+   ],
+   "status": "in_service",
+   "length_km": 183,
+   "max_simplification_km": 0.9,
+   "coords": [
+    [
+     -71.2867,
+     48.3761
+    ],
+    [
+     -71.3338,
+     48.3011
+    ],
+    [
+     -71.3399,
+     48.0557
+    ],
+    [
+     -71.4337,
+     47.5063
+    ],
+    [
+     -71.652,
+     47.0575
+    ],
+    [
+     -71.7434,
+     46.9765
+    ],
+    [
+     -71.7018,
+     46.8758
+    ],
+    [
+     -71.7228,
+     46.7925
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/104433020"
+  },
+  {
+   "id": "micoua--outardes",
+   "type": "ac",
+   "kv": 735,
+   "from": "micoua",
+   "to": "outardes",
+   "corridor": "Côte-Nord",
+   "circuits": 2,
+   "refs": [
+    "7100",
+    "7101"
+   ],
+   "status": "in_service",
+   "length_km": 6,
+   "max_simplification_km": 0.3,
+   "coords": [
+    [
+     -68.7396,
+     49.7679
+    ],
+    [
+     -68.6975,
+     49.7274
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/79789267"
+  },
+  {
+   "id": "outardes--manicouagan",
+   "type": "ac",
+   "kv": 735,
+   "from": "outardes",
+   "to": "manicouagan",
+   "corridor": "Côte-Nord",
+   "circuits": 1,
+   "refs": [
+    "7011"
+   ],
+   "status": "in_service",
+   "length_km": 56,
+   "max_simplification_km": 0.3,
+   "coords": [
+    [
+     -68.6975,
+     49.7274
+    ],
+    [
+     -68.6705,
+     49.7111
+    ],
+    [
+     -68.5491,
+     49.5753
+    ],
+    [
+     -68.5266,
+     49.4856
+    ],
+    [
+     -68.4975,
+     49.4537
+    ],
+    [
+     -68.4344,
+     49.308
+    ],
+    [
+     -68.4183,
+     49.293
+    ],
+    [
+     -68.391,
+     49.292
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/790595232"
+  },
+  {
+   "id": "arnaud--micoua",
+   "type": "ac",
+   "kv": 735,
+   "from": "arnaud",
+   "to": "micoua",
+   "corridor": "Côte-Nord",
+   "circuits": 1,
+   "refs": [
+    "7027"
+   ],
+   "status": "in_service",
+   "length_km": 180,
+   "max_simplification_km": 1.9,
+   "coords": [
+    [
+     -66.5929,
+     50.194
+    ],
+    [
+     -66.6611,
+     50.1825
+    ],
+    [
+     -66.9751,
+     49.9908
+    ],
+    [
+     -67.1117,
+     49.8499
+    ],
+    [
+     -67.5767,
+     49.6722
+    ],
+    [
+     -67.8911,
+     49.7073
+    ],
+    [
+     -68.5977,
+     49.7257
+    ],
+    [
+     -68.7396,
+     49.7679
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/899168355"
+  },
+  {
+   "id": "arnaud--manicouagan",
+   "type": "ac",
+   "kv": 735,
+   "from": "arnaud",
+   "to": "manicouagan",
+   "corridor": "Côte-Nord",
+   "circuits": 2,
+   "refs": [
+    "7028",
+    "7029"
+   ],
+   "status": "in_service",
+   "length_km": 168,
+   "max_simplification_km": 1.8,
+   "coords": [
+    [
+     -66.5929,
+     50.194
+    ],
+    [
+     -66.6627,
+     50.1798
+    ],
+    [
+     -66.8533,
+     50.04
+    ],
+    [
+     -66.9738,
+     49.99
+    ],
+    [
+     -67.1105,
+     49.8488
+    ],
+    [
+     -67.7705,
+     49.6007
+    ],
+    [
+     -68.391,
+     49.292
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/899168353"
+  },
+  {
+   "id": "outardes--perigny",
+   "type": "ac",
+   "kv": 735,
+   "from": "outardes",
+   "to": "perigny",
+   "corridor": "Côte-Nord",
+   "circuits": 1,
+   "refs": [
+    "7004"
+   ],
+   "status": "in_service",
+   "length_km": 228,
+   "max_simplification_km": 2.3,
+   "coords": [
+    [
+     -68.6975,
+     49.7274
+    ],
+    [
+     -68.7414,
+     49.7593
+    ],
+    [
+     -69.3444,
+     49.4303
+    ],
+    [
+     -69.7396,
+     49.2798
+    ],
+    [
+     -69.854,
+     49.131
+    ],
+    [
+     -69.8955,
+     48.8663
+    ],
+    [
+     -70.1836,
+     48.2934
+    ],
+    [
+     -70.3084,
+     48.1661
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/790595230"
+  },
+  {
+   "id": "perigny--laurentides",
+   "type": "ac",
+   "kv": 735,
+   "from": "perigny",
+   "to": "laurentides",
+   "corridor": "Côte-Nord",
+   "circuits": 1,
+   "refs": [
+    "7004"
+   ],
+   "status": "in_service",
+   "length_km": 184,
+   "max_simplification_km": 3.3,
+   "coords": [
+    [
+     -70.3084,
+     48.1661
+    ],
+    [
+     -70.3226,
+     47.9112
+    ],
+    [
+     -70.4814,
+     47.8227
+    ],
+    [
+     -70.6337,
+     47.5821
+    ],
+    [
+     -70.7729,
+     47.5931
+    ],
+    [
+     -71.2739,
+     47.1385
+    ],
+    [
+     -71.3696,
+     46.9395
+    ],
+    [
+     -71.3156,
+     46.859
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/790595230"
+  },
+  {
+   "id": "manicouagan--bergeronnes",
+   "type": "ac",
+   "kv": 735,
+   "from": "manicouagan",
+   "to": "bergeronnes",
+   "corridor": "Côte-Nord",
+   "circuits": 3,
+   "refs": [
+    "7007",
+    "7008",
+    "7023"
+   ],
+   "status": "in_service",
+   "length_km": 138,
+   "max_simplification_km": 1.1,
+   "coords": [
+    [
+     -68.391,
+     49.292
+    ],
+    [
+     -68.469,
+     49.2678
+    ],
+    [
+     -68.5009,
+     49.2344
+    ],
+    [
+     -68.4718,
+     49.1594
+    ],
+    [
+     -68.5181,
+     49.1205
+    ],
+    [
+     -68.8378,
+     48.9212
+    ],
+    [
+     -69.0908,
+     48.7968
+    ],
+    [
+     -69.4678,
+     48.3413
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/169027887"
+  },
+  {
+   "id": "bergeronnes--levis",
+   "type": "ac",
+   "kv": 735,
+   "from": "bergeronnes",
+   "to": "levis",
+   "corridor": "Côte-Nord",
+   "circuits": 3,
+   "refs": [
+    "7007",
+    "7008",
+    "7023"
+   ],
+   "status": "in_service",
+   "length_km": 240,
+   "max_simplification_km": 3.6,
+   "coords": [
+    [
+     -69.4678,
+     48.3413
+    ],
+    [
+     -69.8104,
+     48.1518
+    ],
+    [
+     -69.9792,
+     47.7759
+    ],
+    [
+     -70.5555,
+     47.4562
+    ],
+    [
+     -70.7895,
+     47.1418
+    ],
+    [
+     -71.114,
+     46.9147
+    ],
+    [
+     -71.0508,
+     46.8306
+    ],
+    [
+     -71.1924,
+     46.7071
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/169027887"
+  },
+  {
+   "id": "montagnais--arnaud",
+   "type": "ac",
+   "kv": 735,
+   "from": "montagnais",
+   "to": "arnaud",
+   "corridor": "Churchill Falls",
+   "circuits": 3,
+   "refs": [
+    "7031",
+    "7032",
+    "7033"
+   ],
+   "status": "in_service",
+   "length_km": 219,
+   "max_simplification_km": 2.5,
+   "coords": [
+    [
+     -65.7286,
+     51.8924
+    ],
+    [
+     -65.6817,
+     51.5723
+    ],
+    [
+     -65.5846,
+     51.3427
+    ],
+    [
+     -65.9181,
+     50.8922
+    ],
+    [
+     -65.9194,
+     50.6817
+    ],
+    [
+     -66.194,
+     50.3189
+    ],
+    [
+     -66.4782,
+     50.2767
+    ],
+    [
+     -66.5929,
+     50.194
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/73959566"
+  },
+  {
+   "id": "churchill-falls--montagnais",
+   "type": "ac",
+   "kv": 735,
+   "from": "churchill-falls",
+   "to": "montagnais",
+   "corridor": "Churchill Falls",
+   "circuits": 3,
+   "refs": [
+    "7051",
+    "7052",
+    "7053"
+   ],
+   "status": "in_service",
+   "length_km": 226,
+   "max_simplification_km": 0.7,
+   "coords": [
+    [
+     -63.97,
+     53.528
+    ],
+    [
+     -64.7528,
+     52.8997
+    ],
+    [
+     -64.8352,
+     52.7178
+    ],
+    [
+     -64.8605,
+     52.5604
+    ],
+    [
+     -64.9874,
+     52.482
+    ],
+    [
+     -65.69,
+     52.1185
+    ],
+    [
+     -65.7376,
+     51.9075
+    ],
+    [
+     -65.7286,
+     51.8924
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/182119140"
+  },
+  {
+   "id": "laurentides--levis",
+   "type": "ac",
+   "kv": 735,
+   "from": "laurentides",
+   "to": "levis",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7010"
+   ],
+   "status": "in_service",
+   "length_km": 28,
+   "max_simplification_km": 0.7,
+   "coords": [
+    [
+     -71.3156,
+     46.859
+    ],
+    [
+     -71.3139,
+     46.8437
+    ],
+    [
+     -71.3456,
+     46.823
+    ],
+    [
+     -71.322,
+     46.8018
+    ],
+    [
+     -71.3396,
+     46.7729
+    ],
+    [
+     -71.2964,
+     46.7497
+    ],
+    [
+     -71.2873,
+     46.7325
+    ],
+    [
+     -71.1924,
+     46.7071
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/96664413"
+  },
+  {
+   "id": "laurentides--jacques-cartier",
+   "type": "ac",
+   "kv": 735,
+   "from": "laurentides",
+   "to": "jacques-cartier",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7020"
+   ],
+   "status": "in_service",
+   "length_km": 35,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -71.3156,
+     46.859
+    ],
+    [
+     -71.3634,
+     46.877
+    ],
+    [
+     -71.3807,
+     46.8765
+    ],
+    [
+     -71.5465,
+     46.81
+    ],
+    [
+     -71.6891,
+     46.78
+    ],
+    [
+     -71.7228,
+     46.7925
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/27711565"
+  },
+  {
+   "id": "jacques-cartier--bout-de-lile",
+   "type": "ac",
+   "kv": 735,
+   "from": "jacques-cartier",
+   "to": "bout-de-lile",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7017"
+   ],
+   "status": "in_service",
+   "length_km": 229,
+   "max_simplification_km": 4.3,
+   "coords": [
+    [
+     -71.7228,
+     46.7925
+    ],
+    [
+     -71.9848,
+     46.8332
+    ],
+    [
+     -72.7302,
+     46.6422
+    ],
+    [
+     -73.2137,
+     46.364
+    ],
+    [
+     -73.5405,
+     46.0776
+    ],
+    [
+     -73.6034,
+     45.817
+    ],
+    [
+     -73.526,
+     45.6654
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/97412456"
+  },
+  {
+   "id": "jacques-cartier--carignan",
+   "type": "ac",
+   "kv": 735,
+   "from": "jacques-cartier",
+   "to": "carignan",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7002"
+   ],
+   "status": "in_service",
+   "length_km": 183,
+   "max_simplification_km": 2.7,
+   "coords": [
+    [
+     -71.7228,
+     46.7925
+    ],
+    [
+     -71.867,
+     46.8229
+    ],
+    [
+     -72.1052,
+     46.775
+    ],
+    [
+     -72.5426,
+     46.5194
+    ],
+    [
+     -73.045,
+     46.3963
+    ],
+    [
+     -73.3457,
+     46.1598
+    ],
+    [
+     -73.2526,
+     46.0235
+    ],
+    [
+     -73.1568,
+     45.9725
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/112094573"
+  },
+  {
+   "id": "carignan--boucherville",
+   "type": "ac",
+   "kv": 735,
+   "from": "carignan",
+   "to": "boucherville",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7014"
+   ],
+   "status": "in_service",
+   "length_km": 52,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -73.1568,
+     45.9725
+    ],
+    [
+     -73.1557,
+     45.9552
+    ],
+    [
+     -73.1824,
+     45.8937
+    ],
+    [
+     -73.2489,
+     45.8115
+    ],
+    [
+     -73.4119,
+     45.7048
+    ],
+    [
+     -73.3931,
+     45.6965
+    ],
+    [
+     -73.3345,
+     45.6163
+    ],
+    [
+     -73.3655,
+     45.6009
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/78138742"
+  },
+  {
+   "id": "levis--nicolet",
+   "type": "ac",
+   "kv": 735,
+   "from": "levis",
+   "to": "nicolet",
+   "corridor": "St. Lawrence",
+   "circuits": 2,
+   "refs": [
+    "7005",
+    "7035"
+   ],
+   "status": "in_service",
+   "length_km": 110,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -71.1924,
+     46.7071
+    ],
+    [
+     -71.3111,
+     46.6394
+    ],
+    [
+     -71.4388,
+     46.5852
+    ],
+    [
+     -71.4745,
+     46.5341
+    ],
+    [
+     -71.5291,
+     46.48
+    ],
+    [
+     -71.9449,
+     46.1884
+    ],
+    [
+     -72.085,
+     46.1156
+    ],
+    [
+     -72.2549,
+     46.0804
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/96455940"
+  },
+  {
+   "id": "levis--appalaches",
+   "type": "ac",
+   "kv": 735,
+   "from": "levis",
+   "to": "appalaches",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7097"
+   ],
+   "status": "in_service",
+   "length_km": 78,
+   "max_simplification_km": 1.4,
+   "coords": [
+    [
+     -71.1924,
+     46.7071
+    ],
+    [
+     -71.2737,
+     46.6581
+    ],
+    [
+     -71.2617,
+     46.6362
+    ],
+    [
+     -71.3367,
+     46.5576
+    ],
+    [
+     -71.3943,
+     46.5404
+    ],
+    [
+     -71.3507,
+     46.427
+    ],
+    [
+     -71.4468,
+     46.1567
+    ],
+    [
+     -71.397,
+     46.1344
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/96455942"
+  },
+  {
+   "id": "appalaches--des-cantons",
+   "type": "ac",
+   "kv": 735,
+   "from": "appalaches",
+   "to": "des-cantons",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7095"
+   ],
+   "status": "in_service",
+   "length_km": 104,
+   "max_simplification_km": 1.9,
+   "coords": [
+    [
+     -71.397,
+     46.1344
+    ],
+    [
+     -71.443,
+     46.1541
+    ],
+    [
+     -71.6375,
+     46.0179
+    ],
+    [
+     -72.0237,
+     45.8391
+    ],
+    [
+     -72.0386,
+     45.7837
+    ],
+    [
+     -71.9429,
+     45.6598
+    ],
+    [
+     -71.9818,
+     45.6229
+    ],
+    [
+     -71.9537,
+     45.5646
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/81609594"
+  },
+  {
+   "id": "nicolet--des-cantons",
+   "type": "ac",
+   "kv": 735,
+   "from": "nicolet",
+   "to": "des-cantons",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7096"
+   ],
+   "status": "in_service",
+   "length_km": 74,
+   "max_simplification_km": 1.1,
+   "coords": [
+    [
+     -72.2549,
+     46.0804
+    ],
+    [
+     -72.2806,
+     45.9378
+    ],
+    [
+     -72.0952,
+     45.8389
+    ],
+    [
+     -72.0432,
+     45.8325
+    ],
+    [
+     -72.0396,
+     45.7833
+    ],
+    [
+     -71.9907,
+     45.7434
+    ],
+    [
+     -71.9842,
+     45.585
+    ],
+    [
+     -71.9537,
+     45.5646
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/99334610"
+  },
+  {
+   "id": "nicolet--boucherville",
+   "type": "ac",
+   "kv": 735,
+   "from": "nicolet",
+   "to": "boucherville",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7034"
+   ],
+   "status": "in_service",
+   "length_km": 108,
+   "max_simplification_km": 1.6,
+   "coords": [
+    [
+     -72.2549,
+     46.0804
+    ],
+    [
+     -72.4581,
+     45.9241
+    ],
+    [
+     -72.5816,
+     45.9038
+    ],
+    [
+     -72.7175,
+     45.766
+    ],
+    [
+     -72.8471,
+     45.6955
+    ],
+    [
+     -72.9226,
+     45.6689
+    ],
+    [
+     -73.2908,
+     45.6309
+    ],
+    [
+     -73.3655,
+     45.6009
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/100566360"
+  },
+  {
+   "id": "nicolet--hertel",
+   "type": "ac",
+   "kv": 735,
+   "from": "nicolet",
+   "to": "hertel",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7006"
+   ],
+   "status": "in_service",
+   "length_km": 133,
+   "max_simplification_km": 1.6,
+   "coords": [
+    [
+     -72.2549,
+     46.0804
+    ],
+    [
+     -72.4577,
+     45.9235
+    ],
+    [
+     -72.5809,
+     45.9034
+    ],
+    [
+     -72.7168,
+     45.7656
+    ],
+    [
+     -72.8466,
+     45.695
+    ],
+    [
+     -73.3572,
+     45.6056
+    ],
+    [
+     -73.3609,
+     45.5133
+    ],
+    [
+     -73.4289,
+     45.4096
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/78484989"
+  },
+  {
+   "id": "des-cantons--monteregie",
+   "type": "ac",
+   "kv": 735,
+   "from": "des-cantons",
+   "to": "monteregie",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7048"
+   ],
+   "status": "in_service",
+   "length_km": 71,
+   "max_simplification_km": 1.4,
+   "coords": [
+    [
+     -71.9537,
+     45.5646
+    ],
+    [
+     -72.0277,
+     45.6283
+    ],
+    [
+     -72.1052,
+     45.5994
+    ],
+    [
+     -72.1745,
+     45.6124
+    ],
+    [
+     -72.3052,
+     45.5661
+    ],
+    [
+     -72.5962,
+     45.5374
+    ],
+    [
+     -72.6267,
+     45.4937
+    ],
+    [
+     -72.713,
+     45.4989
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/322402553"
+  },
+  {
+   "id": "monteregie--hertel",
+   "type": "ac",
+   "kv": 735,
+   "from": "monteregie",
+   "to": "hertel",
+   "corridor": "St. Lawrence",
+   "circuits": 1,
+   "refs": [
+    "7049"
+   ],
+   "status": "in_service",
+   "length_km": 71,
+   "max_simplification_km": 1.6,
+   "coords": [
+    [
+     -72.713,
+     45.4989
+    ],
+    [
+     -72.7949,
+     45.3818
+    ],
+    [
+     -72.9269,
+     45.396
+    ],
+    [
+     -72.9545,
+     45.3741
+    ],
+    [
+     -73.0404,
+     45.3731
+    ],
+    [
+     -73.1165,
+     45.4174
+    ],
+    [
+     -73.4289,
+     45.4096
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/34330000"
+  },
+  {
+   "id": "boucherville--bout-de-lile",
+   "type": "ac",
+   "kv": 735,
+   "from": "boucherville",
+   "to": "bout-de-lile",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7009"
+   ],
+   "status": "in_service",
+   "length_km": 16,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -73.3655,
+     45.6009
+    ],
+    [
+     -73.4379,
+     45.6516
+    ],
+    [
+     -73.526,
+     45.6654
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/78086636"
+  },
+  {
+   "id": "bout-de-lile--duvernay",
+   "type": "ac",
+   "kv": 735,
+   "from": "bout-de-lile",
+   "to": "duvernay",
+   "corridor": "Montréal ring",
+   "circuits": 2,
+   "refs": [
+    "7009",
+    "7017"
+   ],
+   "status": "in_service",
+   "length_km": 15,
+   "max_simplification_km": 0.3,
+   "coords": [
+    [
+     -73.526,
+     45.6654
+    ],
+    [
+     -73.5427,
+     45.6927
+    ],
+    [
+     -73.5541,
+     45.6953
+    ],
+    [
+     -73.6659,
+     45.6708
+    ],
+    [
+     -73.6722,
+     45.6626
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/78086636"
+  },
+  {
+   "id": "duvernay--judith-jasmin",
+   "type": "ac",
+   "kv": 735,
+   "from": "duvernay",
+   "to": "judith-jasmin",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7046"
+   ],
+   "status": "in_service",
+   "length_km": 10,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -73.6722,
+     45.6626
+    ],
+    [
+     -73.6648,
+     45.697
+    ],
+    [
+     -73.704,
+     45.7186
+    ],
+    [
+     -73.7244,
+     45.7175
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/110303337"
+  },
+  {
+   "id": "judith-jasmin--chenier",
+   "type": "ac",
+   "kv": 735,
+   "from": "judith-jasmin",
+   "to": "chenier",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7046"
+   ],
+   "status": "in_service",
+   "length_km": 33,
+   "max_simplification_km": 0.4,
+   "coords": [
+    [
+     -73.7244,
+     45.7175
+    ],
+    [
+     -73.8247,
+     45.7093
+    ],
+    [
+     -73.8621,
+     45.7139
+    ],
+    [
+     -73.8836,
+     45.7074
+    ],
+    [
+     -73.9533,
+     45.6546
+    ],
+    [
+     -74.017,
+     45.6319
+    ],
+    [
+     -74.06,
+     45.5879
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/110303337"
+  },
+  {
+   "id": "chenier--chateauguay",
+   "type": "ac",
+   "kv": 735,
+   "from": "chenier",
+   "to": "chateauguay",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7042"
+   ],
+   "status": "in_service",
+   "length_km": 94,
+   "max_simplification_km": 3.0,
+   "coords": [
+    [
+     -74.06,
+     45.5879
+    ],
+    [
+     -74.3628,
+     45.5332
+    ],
+    [
+     -74.3477,
+     45.4226
+    ],
+    [
+     -74.0462,
+     45.3209
+    ],
+    [
+     -73.9745,
+     45.2339
+    ],
+    [
+     -73.9191,
+     45.2778
+    ],
+    [
+     -73.8699,
+     45.254
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/124919799"
+  },
+  {
+   "id": "chateauguay--hertel",
+   "type": "ac",
+   "kv": 735,
+   "from": "chateauguay",
+   "to": "hertel",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7038"
+   ],
+   "status": "in_service",
+   "length_km": 46,
+   "max_simplification_km": 0.7,
+   "coords": [
+    [
+     -73.8699,
+     45.254
+    ],
+    [
+     -73.8177,
+     45.3021
+    ],
+    [
+     -73.7395,
+     45.3321
+    ],
+    [
+     -73.6989,
+     45.3287
+    ],
+    [
+     -73.6668,
+     45.343
+    ],
+    [
+     -73.5459,
+     45.3154
+    ],
+    [
+     -73.419,
+     45.3785
+    ],
+    [
+     -73.4289,
+     45.4096
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/129284279"
+  },
+  {
+   "id": "boucherville--hertel",
+   "type": "ac",
+   "kv": 735,
+   "from": "boucherville",
+   "to": "hertel",
+   "corridor": "Montréal ring",
+   "circuits": 1,
+   "refs": [
+    "7036"
+   ],
+   "status": "in_service",
+   "length_km": 25,
+   "max_simplification_km": 0.6,
+   "coords": [
+    [
+     -73.3655,
+     45.6009
+    ],
+    [
+     -73.3574,
+     45.5983
+    ],
+    [
+     -73.3721,
+     45.5863
+    ],
+    [
+     -73.3786,
+     45.554
+    ],
+    [
+     -73.3603,
+     45.5302
+    ],
+    [
+     -73.3664,
+     45.509
+    ],
+    [
+     -73.437,
+     45.4248
+    ],
+    [
+     -73.4289,
+     45.4096
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/34252633"
+  },
+  {
+   "id": "micoua--saguenay",
+   "type": "ac",
+   "kv": 735,
+   "from": "micoua",
+   "to": "saguenay",
+   "corridor": "Micoua-Saguenay",
+   "circuits": 2,
+   "refs": [
+    "7019"
+   ],
+   "status": "in_service",
+   "length_km": 250,
+   "max_simplification_km": 2.3,
+   "coords": [
+    [
+     -68.7396,
+     49.7679
+    ],
+    [
+     -68.8657,
+     49.667
+    ],
+    [
+     -69.8004,
+     49.2525
+    ],
+    [
+     -70.0138,
+     49.0995
+    ],
+    [
+     -70.6543,
+     48.8198
+    ],
+    [
+     -71.0221,
+     48.5998
+    ],
+    [
+     -71.1707,
+     48.5704
+    ],
+    [
+     -71.2867,
+     48.3761
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/79790281",
+   "note": "Original line 7019 plus the 262 km line commissioned in December 2023 (https://www.renewcanada.net/hydro-quebec-announces-commissioning-of-micoua-saguenay-transmission-line/)."
+  },
+  {
+   "id": "chateauguay--massena",
+   "type": "ac",
+   "kv": 765,
+   "from": "chateauguay",
+   "to": "massena",
+   "corridor": "Québec-New York",
+   "circuits": 1,
+   "refs": [
+    "7040"
+   ],
+   "status": "in_service",
+   "length_km": 90,
+   "max_simplification_km": 1.4,
+   "coords": [
+    [
+     -73.8699,
+     45.254
+    ],
+    [
+     -74.0515,
+     45.1755
+    ],
+    [
+     -74.1451,
+     45.1659
+    ],
+    [
+     -74.4167,
+     45.023
+    ],
+    [
+     -74.5453,
+     44.9295
+    ],
+    [
+     -74.6673,
+     44.9189
+    ],
+    [
+     -74.706,
+     44.938
+    ],
+    [
+     -74.835,
+     44.92
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/8735232",
+   "crosses": "QC-NY"
+  },
+  {
+   "id": "dc-radisson-nicolet",
+   "type": "dc",
+   "kv": 450,
+   "from": "radisson-dc",
+   "to": "nicolet-dc",
+   "corridor": "Phase I/II (Québec-New England)",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 1015,
+   "max_simplification_km": 8.5,
+   "coords": [
+    [
+     -77.7459,
+     53.7254
+    ],
+    [
+     -77.4285,
+     53.3098
+    ],
+    [
+     -76.8339,
+     51.6393
+    ],
+    [
+     -72.9789,
+     47.8878
+    ],
+    [
+     -72.4209,
+     46.8112
+    ],
+    [
+     -71.9599,
+     46.5859
+    ],
+    [
+     -72.2487,
+     46.0797
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/165782021",
+   "mw": 2000
+  },
+  {
+   "id": "dc-nicolet-cantons",
+   "type": "dc",
+   "kv": 450,
+   "from": "nicolet-dc",
+   "to": "des-cantons-dc",
+   "corridor": "Phase I/II (Québec-New England)",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 106,
+   "max_simplification_km": 3.1,
+   "coords": [
+    [
+     -72.2487,
+     46.0797
+    ],
+    [
+     -71.8187,
+     45.935
+    ],
+    [
+     -71.8862,
+     45.8705
+    ],
+    [
+     -71.8151,
+     45.792
+    ],
+    [
+     -71.8725,
+     45.7361
+    ],
+    [
+     -71.7544,
+     45.6647
+    ],
+    [
+     -71.9043,
+     45.5383
+    ],
+    [
+     -71.9502,
+     45.5625
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/165794338",
+   "mw": 2000
+  },
+  {
+   "id": "dc-cantons-border",
+   "type": "dc",
+   "kv": 450,
+   "from": "des-cantons-dc",
+   "to": "border:phase2",
+   "corridor": "Phase I/II (Québec-New England)",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 79,
+   "max_simplification_km": 1.3,
+   "coords": [
+    [
+     -71.9502,
+     45.5625
+    ],
+    [
+     -71.8106,
+     45.4885
+    ],
+    [
+     -71.7724,
+     45.384
+    ],
+    [
+     -71.6515,
+     45.2697
+    ],
+    [
+     -71.6031,
+     45.1892
+    ],
+    [
+     -71.604,
+     45.1268
+    ],
+    [
+     -71.665,
+     45.0434
+    ],
+    [
+     -71.7365,
+     45.0114
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/321939981",
+   "mw": 2000
+  },
+  {
+   "id": "dc-border-sandy-pond",
+   "type": "dc",
+   "kv": 450,
+   "from": "border:phase2",
+   "to": "sandy-pond",
+   "corridor": "Phase I/II (Québec-New England)",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 307,
+   "max_simplification_km": 3.8,
+   "coords": [
+    [
+     -71.7365,
+     45.0114
+    ],
+    [
+     -71.7073,
+     44.5489
+    ],
+    [
+     -71.7991,
+     44.4002
+    ],
+    [
+     -72.0163,
+     44.2818
+    ],
+    [
+     -71.7602,
+     43.4423
+    ],
+    [
+     -71.5564,
+     43.0133
+    ],
+    [
+     -71.3732,
+     42.8038
+    ],
+    [
+     -71.524,
+     42.571
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/82515700",
+   "mw": 2000,
+   "outside_quebec": true
+  },
+  {
+   "id": "dc-appalaches-border",
+   "type": "dc",
+   "kv": 320,
+   "from": "appalaches-dc",
+   "to": "border:necec",
+   "corridor": "NECEC / Appalaches-Maine",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 101,
+   "max_simplification_km": 1.6,
+   "coords": [
+    [
+     -71.395,
+     46.1329
+    ],
+    [
+     -71.3329,
+     46.0594
+    ],
+    [
+     -71.3569,
+     45.9936
+    ],
+    [
+     -71.2703,
+     45.7842
+    ],
+    [
+     -71.0071,
+     45.6338
+    ],
+    [
+     -70.9298,
+     45.6098
+    ],
+    [
+     -70.8956,
+     45.6337
+    ],
+    [
+     -70.7209,
+     45.5157
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/1294816468",
+   "mw": 1200,
+   "in_service_date": "2026-01-16",
+   "status_source": "https://www.eia.gov/todayinenergy/detail.php?id=67105"
+  },
+  {
+   "id": "dc-border-lewiston",
+   "type": "dc",
+   "kv": 320,
+   "from": "border:necec",
+   "to": "lewiston",
+   "corridor": "NECEC / Appalaches-Maine",
+   "circuits": 1,
+   "status": "in_service",
+   "length_km": 232,
+   "max_simplification_km": 4.6,
+   "coords": [
+    [
+     -70.7209,
+     45.5157
+    ],
+    [
+     -70.5529,
+     45.4627
+    ],
+    [
+     -70.1348,
+     45.5076
+    ],
+    [
+     -69.8376,
+     45.2987
+    ],
+    [
+     -69.9098,
+     44.7828
+    ],
+    [
+     -70.1363,
+     44.643
+    ],
+    [
+     -70.1807,
+     44.1567
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/1303315641",
+   "mw": 1200,
+   "in_service_date": "2026-01-16",
+   "status_source": "https://www.eia.gov/todayinenergy/detail.php?id=67105",
+   "outside_quebec": true
+  },
+  {
+   "id": "dc-hertel-border",
+   "type": "dc",
+   "kv": 400,
+   "from": "hertel-dc",
+   "to": "border:chpe",
+   "corridor": "Hertel-New York / CHPE",
+   "circuits": 1,
+   "status": "in_service_forced_outage",
+   "length_km": 47,
+   "max_simplification_km": 0.0,
+   "coords": [
+    [
+     -73.4289,
+     45.4096
+    ],
+    [
+     -73.47,
+     45.3
+    ],
+    [
+     -73.45,
+     45.17
+    ],
+    [
+     -73.38,
+     45.08
+    ],
+    [
+     -73.34,
+     45.0108
+    ]
+   ],
+   "source": "https://www.hydroquebec.com/projects/hertel-new-york-interconnection/work.html",
+   "geometry_quality": "approximate: hand-placed vertices along the published route (Highway 15, Saint-Cyprien-de-Napierville, Lacolle, Richelieu River)",
+   "mw": 1250,
+   "underground": true,
+   "in_service_date": "2026-05-13",
+   "status_source": "https://www.eia.gov/todayinenergy/detail.php?id=67867",
+   "outage": {
+    "type": "forced",
+    "start": "2026-12-11T11:14",
+    "scheduled_return": "2027-01-10T23:59",
+    "timezone": "America/New_York",
+    "as_of": "2026-12-29",
+    "source": "https://mis.nyiso.com/public/csv/os/outage-schedule.csv"
+   }
+  },
+  {
+   "id": "dc-border-astoria",
+   "type": "dc",
+   "kv": 400,
+   "from": "border:chpe",
+   "to": "astoria",
+   "corridor": "Hertel-New York / CHPE",
+   "circuits": 1,
+   "status": "in_service_forced_outage",
+   "length_km": 493,
+   "max_simplification_km": 2.5,
+   "coords": [
+    [
+     -73.34,
+     45.0108
+    ],
+    [
+     -73.33,
+     44.5
+    ],
+    [
+     -73.42,
+     43.55
+    ],
+    [
+     -73.95,
+     42.8
+    ],
+    [
+     -73.9076,
+     42.1416
+    ],
+    [
+     -74.0036,
+     41.4695
+    ],
+    [
+     -73.9495,
+     41.3945
+    ],
+    [
+     -73.9836,
+     41.2012
+    ],
+    [
+     -73.8795,
+     41.1351
+    ],
+    [
+     -73.9341,
+     40.8328
+    ],
+    [
+     -73.9,
+     40.787
+    ]
+   ],
+   "source": "https://www.openstreetmap.org/way/1322904647",
+   "outside_quebec": true,
+   "geometry_quality": "approximate north of latitude 42.14 (hand-placed along Lake Champlain and the overland section); OSM cable geometry south of it",
+   "mw": 1250,
+   "underground": true,
+   "in_service_date": "2026-05-13",
+   "status_source": "https://www.eia.gov/todayinenergy/detail.php?id=67867",
+   "outage": {
+    "type": "forced",
+    "start": "2026-12-11T11:14",
+    "scheduled_return": "2027-01-10T23:59",
+    "timezone": "America/New_York",
+    "as_of": "2026-12-29",
+    "source": "https://mis.nyiso.com/public/csv/os/outage-schedule.csv"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "id": "robert-bourassa",
+   "name": "Robert-Bourassa",
+   "type": "hydro",
+   "mw": 5616,
+   "lon": -77.5316,
+   "lat": 53.7815,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/184454881"
+  },
+  {
+   "id": "lg2a",
+   "name": "La Grande-2-A",
+   "type": "hydro",
+   "mw": 2106,
+   "lon": -77.5489,
+   "lat": 53.7808,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/323897853"
+  },
+  {
+   "id": "lg3",
+   "name": "La Grande-3",
+   "type": "hydro",
+   "mw": 2417,
+   "lon": -75.9875,
+   "lat": 53.7275,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/321910705"
+  },
+  {
+   "id": "lg4",
+   "name": "La Grande-4",
+   "type": "hydro",
+   "mw": 2779,
+   "lon": -73.4666,
+   "lat": 53.8862,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/188623562"
+  },
+  {
+   "id": "lg1",
+   "name": "La Grande-1",
+   "type": "hydro",
+   "mw": 1436,
+   "lon": -78.5703,
+   "lat": 53.7339,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/158957854"
+  },
+  {
+   "id": "laforge1",
+   "name": "Laforge-1",
+   "type": "hydro",
+   "mw": 878,
+   "lon": -72.6151,
+   "lat": 54.1691,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/440985895"
+  },
+  {
+   "id": "laforge2",
+   "name": "Laforge-2",
+   "type": "hydro",
+   "mw": 319,
+   "lon": -71.2792,
+   "lat": 54.5907,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/442136079"
+  },
+  {
+   "id": "brisay",
+   "name": "Brisay",
+   "type": "hydro",
+   "mw": 469,
+   "lon": -70.5129,
+   "lat": 54.4493,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/322119602"
+  },
+  {
+   "id": "eastmain1",
+   "name": "Eastmain-1",
+   "type": "hydro",
+   "mw": 480,
+   "lon": -76.0512,
+   "lat": 52.1818,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/184454879"
+  },
+  {
+   "id": "bernard-landry",
+   "name": "Bernard-Landry (Eastmain-1-A)",
+   "type": "hydro",
+   "mw": 768,
+   "lon": -76.0418,
+   "lat": 52.1795,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "La Grande",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/184454880"
+  },
+  {
+   "id": "manic5",
+   "name": "Manic-5",
+   "type": "hydro",
+   "mw": 1596,
+   "lon": -68.7268,
+   "lat": 50.6397,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/80961191"
+  },
+  {
+   "id": "manic5pa",
+   "name": "Manic-5-PA",
+   "type": "hydro",
+   "mw": 1064,
+   "lon": -68.734,
+   "lat": 50.646,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/184496025"
+  },
+  {
+   "id": "rene-levesque",
+   "name": "René-Lévesque (Manic-3)",
+   "type": "hydro",
+   "mw": 1326,
+   "lon": -68.5956,
+   "lat": 49.7399,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/322366621"
+  },
+  {
+   "id": "jean-lesage",
+   "name": "Jean-Lesage (Manic-2)",
+   "type": "hydro",
+   "mw": 1229,
+   "lon": -68.3463,
+   "lat": 49.3211,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/80891261"
+  },
+  {
+   "id": "outardes2",
+   "name": "Outardes-2",
+   "type": "hydro",
+   "mw": 523,
+   "lon": -68.3896,
+   "lat": 49.1446,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/418101749"
+  },
+  {
+   "id": "outardes3",
+   "name": "Outardes-3",
+   "type": "hydro",
+   "mw": 1026,
+   "lon": -68.7232,
+   "lat": 49.5565,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/206042491"
+  },
+  {
+   "id": "outardes4",
+   "name": "Outardes-4",
+   "type": "hydro",
+   "mw": 785,
+   "lon": -68.9038,
+   "lat": 49.7036,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/79791984"
+  },
+  {
+   "id": "toulnustouc",
+   "name": "Toulnustouc",
+   "type": "hydro",
+   "mw": 526,
+   "lon": -68.1594,
+   "lat": 49.9706,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Manic-Outardes",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/510260101"
+  },
+  {
+   "id": "bersimis1",
+   "name": "Bersimis-1",
+   "type": "hydro",
+   "mw": 1125,
+   "lon": -69.5516,
+   "lat": 49.2934,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Betsiamites",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/510844848"
+  },
+  {
+   "id": "bersimis2",
+   "name": "Bersimis-2",
+   "type": "hydro",
+   "mw": 845,
+   "lon": -69.2259,
+   "lat": 49.1753,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Betsiamites",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/252894913"
+  },
+  {
+   "id": "sm3",
+   "name": "Sainte-Marguerite-3",
+   "type": "hydro",
+   "mw": 882,
+   "lon": -66.7816,
+   "lat": 50.7148,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Sainte-Marguerite",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/320744441"
+  },
+  {
+   "id": "romaine2",
+   "name": "Romaine-2",
+   "type": "hydro",
+   "mw": 640,
+   "lon": -63.1942,
+   "lat": 50.6244,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Romaine",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/483138845"
+  },
+  {
+   "id": "romaine3",
+   "name": "Romaine-3",
+   "type": "hydro",
+   "mw": 395,
+   "lon": -63.4003,
+   "lat": 51.1141,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Romaine",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/533642342"
+  },
+  {
+   "id": "peribonka",
+   "name": "Péribonka",
+   "type": "hydro",
+   "mw": 385,
+   "lon": -71.1799,
+   "lat": 49.5099,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Péribonka",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/418200919"
+  },
+  {
+   "id": "trenche",
+   "name": "Trenche",
+   "type": "hydro",
+   "mw": 302,
+   "lon": -72.8782,
+   "lat": 47.7522,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Saint-Maurice",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/111013066"
+  },
+  {
+   "id": "beauharnois",
+   "name": "Beauharnois",
+   "type": "hydro",
+   "mw": 1864,
+   "lon": -73.9094,
+   "lat": 45.312,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "St. Lawrence",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/230166225"
+  },
+  {
+   "id": "carillon",
+   "name": "Carillon",
+   "type": "hydro",
+   "mw": 762,
+   "lon": -74.383,
+   "lat": 45.5686,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Ottawa River",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/418202531"
+  },
+  {
+   "id": "shipshaw",
+   "name": "Shipshaw",
+   "type": "hydro",
+   "mw": 1145,
+   "lon": -71.2156,
+   "lat": 48.4477,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Saguenay",
+   "owner": "Rio Tinto",
+   "mw_source": "https://www.newswire.ca/news-releases/rio-tinto-alcan-inaugurates-the-completion-of-the-shipshaw-powerhouse-project-in-saguenay-quebec-511171501.html",
+   "source": "https://www.openstreetmap.org/relation/14522187"
+  },
+  {
+   "id": "chute-des-passes",
+   "name": "Chute-des-Passes",
+   "type": "hydro",
+   "mw": 833,
+   "lon": -71.1663,
+   "lat": 49.8402,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Péribonka",
+   "owner": "Rio Tinto",
+   "mw_source": "https://www.openstreetmap.org/way/908822933",
+   "source": "https://www.openstreetmap.org/way/908822933",
+   "note": "Plant MW from OpenStreetMap; the six Rio Tinto plants in OSM sum to 3,133 MW versus the 3,131 MW total Rio Tinto publishes. Wikipedia lists 750 MW."
+  },
+  {
+   "id": "isle-maligne",
+   "name": "Isle-Maligne",
+   "type": "hydro",
+   "mw": 448,
+   "lon": -71.6348,
+   "lat": 48.5771,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Saguenay",
+   "owner": "Rio Tinto",
+   "mw_source": "https://www.openstreetmap.org/way/143637579",
+   "source": "https://www.openstreetmap.org/way/143637579",
+   "note": "Plant MW from OpenStreetMap; the six Rio Tinto plants in OSM sum to 3,133 MW versus the 3,131 MW total Rio Tinto publishes. Wikipedia lists 402 MW."
+  },
+  {
+   "id": "becancour-tce",
+   "name": "Bécancour (cogénération, TC Énergie)",
+   "type": "thermal",
+   "mw": 547,
+   "lon": -72.4027,
+   "lat": 46.368,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Bécancour",
+   "owner": "TC Energy",
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/way/725679683"
+  },
+  {
+   "id": "becancour-tag",
+   "name": "Bécancour (turbines à gaz de pointe)",
+   "type": "thermal",
+   "mw": 411,
+   "lon": -72.3525,
+   "lat": 46.392,
+   "province": "QC",
+   "in_quebec": true,
+   "complex": "Bécancour",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/1016440372"
+  },
+  {
+   "id": "churchill-falls",
+   "name": "Churchill Falls",
+   "type": "hydro",
+   "mw": 5428,
+   "lon": -63.9659,
+   "lat": 53.5287,
+   "province": "NL",
+   "in_quebec": false,
+   "complex": "Churchill",
+   "owner": "CF(L)Co",
+   "mw_source": "https://en.wikipedia.org/wiki/Churchill_Falls_Generating_Station",
+   "source": "https://en.wikipedia.org/wiki/Churchill_Falls_Generating_Station",
+   "note": "In Labrador; outside Quebec. Do not add to Hydro-Québec installed capacity."
+  }
+ ],
+ "wind": [
+  {
+   "id": "beaupre",
+   "name": "Seigneurie de Beaupré",
+   "type": "wind",
+   "mw": 363.2,
+   "lon": -70.8948,
+   "lat": 47.3262,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Seigneurie de Beaupré 2",
+     "mw": 131.2
+    },
+    {
+     "name": "Seigneurie de Beaupré 3",
+     "mw": 140.6
+    },
+    {
+     "name": "Seigneurie de Beaupré 4",
+     "mw": 67.9
+    },
+    {
+     "name": "Côte-de-Beaupré",
+     "mw": 23.5
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7423901"
+  },
+  {
+   "id": "riviere-du-moulin",
+   "name": "Rivière-du-Moulin",
+   "type": "wind",
+   "mw": 350,
+   "lon": -71.0909,
+   "lat": 47.9686,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Rivière-du-Moulin",
+     "mw": 350
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7827967"
+  },
+  {
+   "id": "lac-alfred",
+   "name": "Lac-Alfred / La Mitis",
+   "type": "wind",
+   "mw": 324.6,
+   "lon": -67.7564,
+   "lat": 48.3795,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Lac-Alfred",
+     "mw": 300
+    },
+    {
+     "name": "La Mitis",
+     "mw": 24.6
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7426378"
+  },
+  {
+   "id": "gros-morne",
+   "name": "Gros-Morne / Mont-Louis",
+   "type": "wind",
+   "mw": 312.0,
+   "lon": -65.5075,
+   "lat": 49.1996,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Gros-Morne",
+     "mw": 211.5
+    },
+    {
+     "name": "Mont-Louis",
+     "mw": 100.5
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/4541057"
+  },
+  {
+   "id": "anse-a-valleau",
+   "name": "Anse-à-Valleau / Montagne Sèche",
+   "type": "wind",
+   "mw": 159.0,
+   "lon": -64.7552,
+   "lat": 49.1286,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Anse-à-Valleau",
+     "mw": 100.5
+    },
+    {
+     "name": "Montagne Sèche",
+     "mw": 58.5
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/4541058"
+  },
+  {
+   "id": "le-plateau",
+   "name": "Le Plateau 1-4",
+   "type": "wind",
+   "mw": 255.8,
+   "lon": -67.4495,
+   "lat": 48.0729,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Le Plateau",
+     "mw": 138.6
+    },
+    {
+     "name": "Le Plateau 2",
+     "mw": 21.2
+    },
+    {
+     "name": "Le Plateau 3",
+     "mw": 21.2
+    },
+    {
+     "name": "Roncevaux (Le Plateau 4)",
+     "mw": 74.8
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7424387"
+  },
+  {
+   "id": "nicolas-riou",
+   "name": "Nicolas-Riou",
+   "type": "wind",
+   "mw": 224.3,
+   "lon": -68.8732,
+   "lat": 48.1337,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Nicolas-Riou",
+     "mw": 224.3
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/14052844"
+  },
+  {
+   "id": "apuiat",
+   "name": "Apuiat",
+   "type": "wind",
+   "mw": 200,
+   "lon": -67.3187,
+   "lat": 49.747,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Apuiat",
+     "mw": 200
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/19508533"
+  },
+  {
+   "id": "murdochville",
+   "name": "Murdochville",
+   "type": "wind",
+   "mw": 182,
+   "lon": -65.4635,
+   "lat": 48.9716,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Mont Copper",
+     "mw": 54
+    },
+    {
+     "name": "Mont Miller",
+     "mw": 54
+    },
+    {
+     "name": "Mont Rothery",
+     "mw": 74
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/4541059"
+  },
+  {
+   "id": "matane",
+   "name": "Baie-des-Sables / Saint-Ulric",
+   "type": "wind",
+   "mw": 242.8,
+   "lon": -67.7386,
+   "lat": 48.7171,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Baie-des-Sables",
+     "mw": 109.5
+    },
+    {
+     "name": "Saint-Ulric/Saint-Léandre",
+     "mw": 133.3
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/4541054"
+  },
+  {
+   "id": "chaleurs",
+   "name": "Carleton / Mesgi'g Ugju's'n",
+   "type": "wind",
+   "mw": 258.8,
+   "lon": -66.4769,
+   "lat": 48.2662,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Carleton",
+     "mw": 109.5
+    },
+    {
+     "name": "Mesgi'g Ugju's'n (Rivière-Nouvelle)",
+     "mw": 149.3
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7426464"
+  },
+  {
+   "id": "massif-du-sud",
+   "name": "Massif du Sud",
+   "type": "wind",
+   "mw": 150,
+   "lon": -70.4571,
+   "lat": 46.5728,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Massif du Sud",
+     "mw": 150
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7430763"
+  },
+  {
+   "id": "thetford",
+   "name": "Des Moulins / Mont Sainte-Marguerite / L'Érable",
+   "type": "wind",
+   "mw": 382.9,
+   "lon": -71.3503,
+   "lat": 46.2118,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Des Moulins",
+     "mw": 135.7
+    },
+    {
+     "name": "Mont Sainte-Marguerite",
+     "mw": 147.2
+    },
+    {
+     "name": "De l'Érable",
+     "mw": 100
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7430765"
+  },
+  {
+   "id": "monteregie",
+   "name": "Montérégie",
+   "type": "wind",
+   "mw": 101.2,
+   "lon": -73.6529,
+   "lat": 45.2918,
+   "province": "QC",
+   "status": "in_service",
+   "farms": [
+    {
+     "name": "Montérégie",
+     "mw": 101.2
+    }
+   ],
+   "mw_source": "https://www.hydroquebec.com/data/transenergie/pdf/liste-centrales-privees-raccordees-au-reseau-hq.pdf",
+   "source": "https://www.openstreetmap.org/relation/7412014"
+  }
+ ],
+ "solar": [
+  {
+   "id": "gabrielle-bodis",
+   "name": "Gabrielle-Bodis (La Prairie)",
+   "type": "solar",
+   "mw": 9.45,
+   "lon": -73.4366,
+   "lat": 45.4145,
+   "province": "QC",
+   "municipality": "La Prairie",
+   "status": "in_service",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/relation/13458083"
+  },
+  {
+   "id": "robert-a-boyd",
+   "name": "Robert-A.-Boyd (Varennes)",
+   "type": "solar",
+   "mw": 1.5,
+   "lon": -73.3787,
+   "lat": 45.6205,
+   "province": "QC",
+   "municipality": "Varennes",
+   "status": "in_service",
+   "owner": "Hydro-Québec",
+   "mw_source": "https://www.hydroquebec.com/generation/generating-stations.html",
+   "source": "https://www.openstreetmap.org/way/1103691740"
+  }
+ ],
+ "interconnections": [
+  {
+   "id": "outaouais",
+   "name": "Outaouais",
+   "neighbor": "ON",
+   "quebec_substation": "outaouais",
+   "neighbor_end": "Hawthorne (Ottawa)",
+   "lon": -75.4228,
+   "lat": 45.5197,
+   "kv": 230,
+   "type": "back-to-back",
+   "mw_export": 1250,
+   "mw_import": 1250,
+   "capacity_source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/Renewed-Market-Rules-and-Manuals/market-manuals/system-operations/ieso-so-near-term-assessments-and-reports.pdf",
+   "feed": "IESO PQ.AT",
+   "source": "https://www.openstreetmap.org/way/87817211",
+   "lines": "A41T/A42T",
+   "status": "in_service"
+  },
+  {
+   "id": "beauharnois",
+   "name": "Beauharnois-St. Lawrence",
+   "neighbor": "ON",
+   "quebec_substation": "beauharnois",
+   "neighbor_end": "St. Lawrence TS (Cornwall)",
+   "lon": -74.3885,
+   "lat": 45.2394,
+   "kv": 230,
+   "type": "ac-radial",
+   "mw_export": 800,
+   "mw_import": 470,
+   "capacity_source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/Renewed-Market-Rules-and-Manuals/market-manuals/system-operations/ieso-so-near-term-assessments-and-reports.pdf",
+   "feed": "IESO PQ.B5D.B31L",
+   "source": "https://www.openstreetmap.org/way/547569638",
+   "lines": "B5D/B31L",
+   "status": "in_service"
+  },
+  {
+   "id": "masson-d5a",
+   "name": "Masson (Maclaren)",
+   "neighbor": "ON",
+   "quebec_substation": "masson",
+   "neighbor_end": "Hawthorne (Ottawa)",
+   "lon": -75.4235,
+   "lat": 45.5197,
+   "kv": 230,
+   "type": "ac-radial",
+   "mw_export": 250,
+   "mw_import": 200,
+   "capacity_source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/Renewed-Market-Rules-and-Manuals/market-manuals/system-operations/ieso-so-near-term-assessments-and-reports.pdf",
+   "feed": "IESO PQ.D5A",
+   "source": "https://www.openstreetmap.org/way/87817195",
+   "lines": "D5A",
+   "note": "Generation at Masson switched radially to Ontario.",
+   "status": "in_service"
+  },
+  {
+   "id": "masson-h9a",
+   "name": "Masson (115 kV)",
+   "neighbor": "ON",
+   "quebec_substation": "masson",
+   "neighbor_end": "Hawthorne (Ottawa)",
+   "lon": -75.4235,
+   "lat": 45.5197,
+   "kv": 115,
+   "type": "ac-radial",
+   "mw_export": null,
+   "mw_import": null,
+   "capacity_source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/Renewed-Market-Rules-and-Manuals/market-manuals/system-operations/ieso-so-near-term-assessments-and-reports.pdf",
+   "feed": "IESO PQ.H9A",
+   "source": "https://www.openstreetmap.org/way/87817195",
+   "lines": "H9A",
+   "note": "Cannot run at the same time as D5A with Maclaren; no MW limit published in the manual. Merge with D5A on a map.",
+   "status": "in_service"
+  },
+  {
+   "id": "paugan",
+   "name": "Paugan-Chats Falls",
+   "neighbor": "ON",
+   "quebec_substation": "paugan",
+   "neighbor_end": "Chats Falls",
+   "lon": -76.2103,
+   "lat": 45.5167,
+   "kv": 230,
+   "type": "ac-radial",
+   "mw_export": 310,
+   "mw_import": null,
+   "capacity_source": "https://www.ieso.ca/-/media/Files/IESO/Document-Library/Renewed-Market-Rules-and-Manuals/market-manuals/system-operations/ieso-so-near-term-assessments-and-reports.pdf",
+   "feed": "IESO PQ.P33C",
+   "source": "https://www.openstreetmap.org/way/111260197",
+   "lines": "P33C",
+   "note": "310 MW applies when Chelsea generation is above 105 MW. IESO 2017 gives about 350 MW for the Chats Falls-Paugan intertie, which appears to cover P33C and Q4C together.",
+   "status": "in_service"
+  },
+  {
+   "id": "quyon",
+   "name": "Quyon-Chats Falls",
+   "neighbor": "ON",
+   "quebec_substation": "quyon",
+   "neighbor_end": "Chats Falls",
+   "lon": -76.2103,
+   "lat": 45.5167,
+   "kv": 230,
+   "type": "ac-radial",
+   "mw_export": null,
+   "mw_import": 140,
+   "capacity_source": "https://fr.wikipedia.org/wiki/Trans%C3%89nergie",
+   "feed": "IESO PQ.Q4C",
+   "source": "https://www.openstreetmap.org/way/111260199",
+   "lines": "Q4C",
+   "note": "Wikipedia (fr) gives 345 MW export / 140 MW import for Chats Falls-Paugan as a pair. Merge with P33C on a map.",
+   "status": "in_service"
+  },
+  {
+   "id": "bryson",
+   "name": "Bryson-Chenaux",
+   "neighbor": "ON",
+   "quebec_substation": "bryson",
+   "neighbor_end": "Chenaux",
+   "lon": -76.6799,
+   "lat": 45.6327,
+   "kv": 115,
+   "type": "ac-radial",
+   "mw_export": 65,
+   "mw_import": 0,
+   "capacity_source": "https://www.ieso.ca/-/media/files/ieso/document-library/power-data/supply/intertiereport-20170508.pdf",
+   "feed": "IESO PQ.X2Y",
+   "source": "https://www.openstreetmap.org/way/702167725",
+   "lines": "X2Y",
+   "status": "in_service"
+  },
+  {
+   "id": "rapides-des-iles",
+   "name": "Rapides-des-Îles-Dymond",
+   "neighbor": "ON",
+   "quebec_substation": "rapides-des-iles",
+   "neighbor_end": "Dymond",
+   "lon": -79.5177,
+   "lat": 47.6304,
+   "kv": 115,
+   "type": "ac-radial",
+   "mw_export": 80,
+   "mw_import": 0,
+   "capacity_source": "https://www.ieso.ca/-/media/files/ieso/document-library/power-data/supply/intertiereport-20170508.pdf",
+   "feed": "IESO PQ.D4Z",
+   "source": "https://www.openstreetmap.org/way/311244122",
+   "lines": "D4Z",
+   "note": "Wikipedia (fr): 85 MW.",
+   "status": "in_service"
+  },
+  {
+   "id": "kipawa",
+   "name": "Kipawa-Otto Holden",
+   "neighbor": "ON",
+   "quebec_substation": "kipawa",
+   "neighbor_end": "Otto Holden",
+   "lon": -78.7279,
+   "lat": 46.3822,
+   "kv": 115,
+   "type": "ac-radial",
+   "mw_export": 0,
+   "mw_import": 100,
+   "capacity_source": "https://www.ieso.ca/-/media/files/ieso/document-library/power-data/supply/intertiereport-20170508.pdf",
+   "feed": "IESO PQ.H4Z",
+   "source": "https://www.openstreetmap.org/way/311031274",
+   "lines": "H4Z",
+   "note": "Flow from Ontario to Quebec only, about 100 MW (Wikipedia fr: 110). The December 2026 IESO manual now names this circuit A4Z (Antoine-Kipawa).",
+   "status": "in_service"
+  },
+  {
+   "id": "chateauguay",
+   "name": "Châteauguay-Massena",
+   "neighbor": "NY",
+   "quebec_substation": "chateauguay",
+   "neighbor_end": "Massena",
+   "lon": -74.4528,
+   "lat": 44.9979,
+   "kv": 765,
+   "type": "ac+back-to-back",
+   "mw_export": 1800,
+   "mw_import": 1000,
+   "capacity_source": "https://fr.wikipedia.org/wiki/Trans%C3%89nergie",
+   "feed": "NYISO SCH - HQ - NY",
+   "source": "https://www.openstreetmap.org/way/977383839",
+   "lines": "7040",
+   "note": "NYISO posted limits on 2026-12-29: 1,500 MW into New York, 1,000 MW out.",
+   "status": "in_service"
+  },
+  {
+   "id": "cedres",
+   "name": "Les Cèdres-Dennison",
+   "neighbor": "NY",
+   "quebec_substation": "cedres",
+   "neighbor_end": "Dennison",
+   "lon": -74.3554,
+   "lat": 45.2143,
+   "kv": 120,
+   "type": "ac-radial",
+   "mw_export": 199,
+   "mw_import": 100,
+   "capacity_source": "Derived from the HQT 2020 New England/New York totals (2,275/2,170 and 1,999/1,100 MW) minus the known ties",
+   "feed": "NYISO SCH - HQ_CEDARS",
+   "source": "https://www.openstreetmap.org/way/1473481665",
+   "lines": "CD11/CD12",
+   "note": "Crosses into Ontario first, then reaches New York near Cornwall. Also serves Cornwall (Ontario); joint limit 325 MW per HQT. NYISO posted limit on 2026-12-29: 220 MW.",
+   "status": "in_service"
+  },
+  {
+   "id": "chpe",
+   "name": "Hertel-New York (CHPE)",
+   "neighbor": "NY",
+   "quebec_substation": "hertel",
+   "neighbor_end": "Astoria (New York City)",
+   "lon": -73.34,
+   "lat": 45.0108,
+   "kv": 400,
+   "type": "hvdc",
+   "mw_export": 1250,
+   "mw_import": 0,
+   "capacity_source": "https://www.eia.gov/todayinenergy/detail.php?id=67867",
+   "feed": "NYISO SCH - HQ_CHPE",
+   "source": "https://www.hydroquebec.com/projects/hertel-new-york-interconnection/work.html",
+   "status": "in_service_forced_outage",
+   "in_service_date": "2026-05-13",
+   "note": "Border point approximate (Richelieu River at Lacolle). Forced outage since 2026-12-11; NYISO scheduled return 2027-01-10. Import capability set to 0: no source found for flow toward Quebec."
+  },
+  {
+   "id": "phase2",
+   "name": "Des Cantons-Sandy Pond (Phase I/II)",
+   "neighbor": "NE",
+   "quebec_substation": "des-cantons",
+   "neighbor_end": "Sandy Pond",
+   "lon": -71.7365,
+   "lat": 45.0114,
+   "kv": 450,
+   "type": "hvdc",
+   "mw_export": 2000,
+   "mw_import": 2000,
+   "capacity_source": "https://www.hydroquebec.com/data/transenergie/pdf/hqt-plan-directeur-2020.pdf",
+   "feed": null,
+   "source": "https://www.openstreetmap.org/way/321939981",
+   "state": "VT",
+   "note": "Nominal 2,000 MW; ISO-NE has used 1,400 MW as the import limit in capacity filings. Reception value derived from the HQT total less Highgate; Wikipedia (fr) says 1,500.",
+   "status": "in_service"
+  },
+  {
+   "id": "necec",
+   "name": "Appalaches-Maine (NECEC)",
+   "neighbor": "NE",
+   "quebec_substation": "appalaches",
+   "neighbor_end": "Lewiston (Merrill Road)",
+   "lon": -70.7209,
+   "lat": 45.5157,
+   "kv": 320,
+   "type": "hvdc",
+   "mw_export": 1200,
+   "mw_import": 0,
+   "capacity_source": "https://www.eia.gov/todayinenergy/detail.php?id=67105",
+   "feed": null,
+   "source": "https://www.openstreetmap.org/way/1294816468",
+   "state": "ME",
+   "status": "in_service",
+   "in_service_date": "2026-01-16"
+  },
+  {
+   "id": "highgate",
+   "name": "Bedford-Highgate",
+   "neighbor": "NE",
+   "quebec_substation": "bedford",
+   "neighbor_end": "Highgate",
+   "lon": -72.9682,
+   "lat": 45.0142,
+   "kv": 120,
+   "type": "back-to-back",
+   "mw_export": 225,
+   "mw_import": 170,
+   "capacity_source": "https://fr.wikipedia.org/wiki/Trans%C3%89nergie",
+   "feed": null,
+   "source": "https://www.openstreetmap.org/way/509979114",
+   "state": "VT",
+   "note": "225 MW confirmed by Hydro-Québec New England page.",
+   "status": "in_service"
+  },
+  {
+   "id": "stanstead",
+   "name": "Stanstead-Derby",
+   "neighbor": "NE",
+   "quebec_substation": "stanstead",
+   "neighbor_end": "Newport/Derby",
+   "lon": -72.1092,
+   "lat": 45.0056,
+   "kv": 120,
+   "type": "ac-radial",
+   "mw_export": 50,
+   "mw_import": 0,
+   "capacity_source": "Derived from the HQT 2020 New England/New York totals (2,275/2,170 and 1,999/1,100 MW) minus the known ties",
+   "feed": null,
+   "source": "https://www.openstreetmap.org/way/19705617",
+   "state": "VT",
+   "note": "50 MW is a residual (2,275-2,000-225), not a published tie rating; Wikipedia (fr) says 80 MW.",
+   "status": "in_service"
+  },
+  {
+   "id": "madawaska",
+   "name": "Madawaska",
+   "neighbor": "NB",
+   "quebec_substation": "madawaska",
+   "neighbor_end": "Edmundston",
+   "lon": -68.5233,
+   "lat": 47.4587,
+   "kv": 345,
+   "type": "back-to-back",
+   "mw_export": 350,
+   "mw_import": 350,
+   "capacity_source": "https://www.regie-energie.qc.ca/storage/app/media/Suivis/SuiviD-2012-010/HQT_PO_Interconnexions_4nov2016.pdf",
+   "feed": "NB Power QUEBEC (combined)",
+   "source": "https://www.openstreetmap.org/way/551512832",
+   "note": "Converter rating. HQT totals for all New Brunswick ties are 1,029 MW export and 785 MW import, including radially transferred load.",
+   "status": "in_service"
+  },
+  {
+   "id": "eel-river",
+   "name": "Matapédia-Eel River",
+   "neighbor": "NB",
+   "quebec_substation": "matapedia",
+   "neighbor_end": "Eel River (Dalhousie)",
+   "lon": -66.8576,
+   "lat": 48.0002,
+   "kv": 230,
+   "type": "back-to-back",
+   "mw_export": 350,
+   "mw_import": 350,
+   "capacity_source": "https://en.wikipedia.org/wiki/Eel_River_Converter_Station",
+   "feed": "NB Power QUEBEC (combined)",
+   "source": "https://www.openstreetmap.org/way/105969725",
+   "lines": "2101/2102",
+   "status": "in_service"
+  },
+  {
+   "id": "churchill",
+   "name": "Churchill Falls-Montagnais",
+   "neighbor": "NL",
+   "quebec_substation": "montagnais",
+   "neighbor_end": "Churchill Falls",
+   "lon": -65.6931,
+   "lat": 52.1017,
+   "kv": 735,
+   "type": "ac",
+   "mw_export": 0,
+   "mw_import": 5500,
+   "capacity_source": "https://en.wikipedia.org/wiki/Hydro-Qu%C3%A9bec%27s_electricity_transmission_system",
+   "feed": null,
+   "source": "https://www.openstreetmap.org/way/182119140",
+   "lines": "7051/7052/7053",
+   "note": "Import only. Crossing taken from the OSM boundary; Quebec does not recognize the 1927 Labrador boundary.",
+   "status": "in_service"
+  }
+ ],
+ "interconnection_totals": {
+  "source": "https://www.hydroquebec.com/data/transenergie/pdf/hqt-plan-directeur-2020.pdf",
+  "as_of": 2020,
+  "excludes": [
+   "necec",
+   "chpe"
+  ],
+  "mw": {
+   "NY": {
+    "export": 1999,
+    "import": 1100
+   },
+   "ON": {
+    "export": 2705,
+    "import": 1970
+   },
+   "NE": {
+    "export": 2275,
+    "import": 2170
+   },
+   "NB": {
+    "export": 1029,
+    "import": 785
+   },
+   "total": {
+    "export": 7974,
+    "import": 6025
+   }
+  }
+ }
+}

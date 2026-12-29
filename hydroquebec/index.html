@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Fichier statique volontaire : une page Jekyll dotée d’un titre serait ajoutée au menu du blogue. -->
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="data-base" content="https://raw.githubusercontent.com/grenaud/grenaud.github.io/hydroquebec/">
+<title>Le réseau électrique du Québec en ce moment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><h1>Le réseau électrique du Québec en ce moment</h1></header>
+
+<main>
+<p id="notice" class="notice" role="status" hidden></p>
+
+<section class="stage" aria-label="Carte">
+  <div class="zoom">
+    <button type="button" id="zoom-in" aria-label="Zoom avant">+</button>
+    <button type="button" id="zoom-out" aria-label="Zoom arrière">−</button>
+    <button type="button" id="zoom-city">Région de Montréal</button>
+    <button type="button" id="zoom-reset">Carte entière</button>
+  </div>
+  <svg id="map" role="group" aria-label="Carte du réseau de transport du Québec et de ses échanges avec ses voisins. Les mêmes valeurs figurent dans le tableau ci-dessous."></svg>
+  <div class="side">
+    <div class="panel now" aria-live="off">
+      <h2>En ce moment</h2>
+      <dl id="now"></dl>
+      <h2>Production <span id="production-time"></span></h2>
+      <dl id="production"></dl>
+    </div>
+    <div class="panel legend">
+      <h2>Légende</h2>
+      <ul id="legend"></ul>
+    </div>
+  </div>
+  <p class="updated">Dernière mise à jour&nbsp;: <strong id="updated">–</strong></p>
+</section>
+
+<section class="block">
+  <h2>Échanges avec les voisins</h2>
+  <div class="scroll"><table id="ties">
+    <thead><tr><th scope="col">Voisin du Québec</th><th scope="col">Sens</th><th scope="col" class="n">MW</th><th scope="col">Heure</th><th scope="col">Valeur</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+
+<section class="block" id="history">
+  <h2>Historique</h2>
+  <fieldset class="range"><legend>Période</legend>
+    <label><input type="radio" name="range" value="24" checked> 24&nbsp;heures</label>
+    <label><input type="radio" name="range" value="48"> 48&nbsp;heures</label>
+    <label><input type="radio" name="range" value="168"> 7&nbsp;jours</label>
+    <label><input type="radio" name="range" value="720"> 30&nbsp;jours</label>
+  </fieldset>
+  <h3>Production par source et demande <small>MW, moyenne horaire</small></h3>
+  <ul class="keys" id="mix-keys"></ul>
+  <div class="chart" id="mix"></div>
+  <h3>Échanges nets avec les voisins <small>MW, moyenne horaire, sans le Nouveau-Brunswick</small></h3>
+  <ul class="keys" id="net-keys"></ul>
+  <div class="chart" id="net"></div>
+  <details><summary>Afficher les valeurs horaires dans un tableau</summary><p>En MW. Pour les échanges, une valeur négative est une importation.</p><div class="scroll"><table id="hours"></table></div></details>
+</section>
+
+<section class="block notes">
+  <h2>À propos des données</h2>
+  <p>Les données sont recueillies environ toutes les 30&nbsp;minutes, mais GitHub retarde parfois une collecte. Les heures sont celles de l’Est. Chaque source publie à son rythme&nbsp;: la production est connue avec une à deux heures de retard, la production thermique, avec environ six heures de retard, et les échanges avec l’Ontario, avec environ une heure de retard. Même pour une heure donnée, la production, la demande et les échanges ne s’équilibrent pas exactement, notamment parce que le Nouveau-Brunswick est absent et que les sources ne mesurent pas toutes la même chose. Les échanges avec New York sont des valeurs programmées, les autres sont des valeurs mesurées. Ils comprennent l’électricité qui ne fait que transiter par le Québec.</p>
+  <p>La production publiée par Hydro-Québec semble comprendre l’électricité achetée à la centrale de Churchill Falls. Cet échange n’est donc pas compté comme une importation, et aucune valeur en direct n’est publiée à son sujet. Le Nouveau-Brunswick est absent parce qu’Énergie NB ne permet pas de republier ses données. La catégorie «&nbsp;Autres renouvelables&nbsp;» correspond à la production de producteurs indépendants (biomasse, biogaz et petite hydraulique).</p>
+  <p>Les GES directs sont une estimation d’Hydro-Québec, en grammes d’équivalent CO₂ par kilowattheure&nbsp;: les gaz à effet de serre issus de la combustion pour l’électricité consommée au Québec, importations comprises. Les émissions des réservoirs et du reste du cycle de vie ne sont pas comptées.</p>
+  <p>La carte montre le réseau à 735&nbsp;kV, les centrales hydroélectriques de 300&nbsp;MW et plus (le barrage grandit avec la puissance) et les principaux secteurs de parcs éoliens. Les éoliennes tournent et l’eau coule plus vite quand la production augmente, et la cheminée de Bécancour ne fume que lorsque la centrale produit. Un castor et un béluga se sont glissés sur la carte. Les tracés sont simplifiés, et celui du câble Champlain Hudson est approximatif.</p>
+  <p class="credits">Sources&nbsp;: <a href="https://donnees.hydroquebec.com/">données ouvertes d’Hydro-Québec</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr">CC BY-NC 4.0</a>, données adaptées), <a href="https://www.nyiso.com/" hreflang="en">NYISO</a>, <a href="https://www.iso-ne.com/" hreflang="en">ISO New England</a> et <a href="https://www.ieso.ca/francais">SIERE</a>. Tracé du réseau&nbsp;: © les <a href="https://www.openstreetmap.org/copyright/fr">contributeurs d’OpenStreetMap</a> (ODbL). Limites territoriales&nbsp;: Natural Earth. © Société indépendante d’exploitation du réseau d’électricité, 2004-2026. Tous droits réservés. Ces informations sont assujetties aux Conditions d'utilisation énoncées dans le site Internet de la SIERE (www.ieso.ca/francais). Aucun de ces organismes ne cautionne cette page. Présentation inspirée de celle d’<a href="https://www.energinet.dk/energisystemet-lige-nu/" hreflang="da">Energinet</a>.</p>
+</section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

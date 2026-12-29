@@ -1,0 +1,103 @@
+name: Update hydroquebec data
+
+on:
+  schedule:
+    # Off the top of the hour, where GitHub documents delays and dropped runs.
+    # UTC; minutes are the same in Montreal, so no timezone is needed.
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+# Everything not listed here is "none".
+permissions:
+  contents: write   # needed only to push the data branch
+
+# Never overlap. Do not cancel a run that may be in the middle of publishing.
+concurrency:
+  group: hydroquebec
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash     # explicit bash also enables -e and -o pipefail
+
+env:
+  DATA_BRANCH: hydroquebec   # must never be the Pages source branch
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04   # ships Python 3.12; the collector is stdlib-only
+    timeout-minutes: 10
+    steps:
+      - name: Check out the collector only
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false   # no token on disk while parsing remote data
+          sparse-checkout: .github/hydroquebec
+
+      # Read through git, not raw.githubusercontent.com, which can be 5 min old.
+      # A missing branch (first run) is fine. Any other failure stops the run, so
+      # a network error can never overwrite the rolling history with an empty one.
+      - name: Restore previous data
+        run: |
+          mkdir -p "$RUNNER_TEMP/prev" "$RUNNER_TEMP/out"
+          url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          rc=0
+          git ls-remote --exit-code --heads "$url" "refs/heads/$DATA_BRANCH" >/dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git clone --quiet --depth 1 --single-branch --branch "$DATA_BRANCH" "$url" "$RUNNER_TEMP/prev"
+          elif [ "$rc" -eq 2 ]; then
+            echo "No $DATA_BRANCH branch yet; starting with an empty history."
+          else
+            echo "::error::Could not read $DATA_BRANCH (git exit $rc)"
+            exit 1
+          fi
+
+      # Contract: each source is fetched in its own try/except with a timeout; a
+      # failed source keeps its previous values and is marked stale in latest.json;
+      # history.json is trimmed to 30 days; exit non-zero only if every source failed.
+      - name: Collect
+        run: |
+          python3 -I .github/hydroquebec/update.py \
+            --previous "$RUNNER_TEMP/prev" --output "$RUNNER_TEMP/out"
+
+      - name: Validate output
+        run: |
+          python3 -I - "$RUNNER_TEMP/out" <<'PY'
+          import json, pathlib, sys
+          out = pathlib.Path(sys.argv[1])
+          def no_nan(x):
+              raise ValueError("non-finite number")
+          for name, cap in (("latest.json", 200_000), ("history.json", 3_000_000)):
+              p = out / name
+              if p.is_symlink() or not p.is_file():
+                  sys.exit(f"{name}: missing or not a regular file")
+              if not 2 < p.stat().st_size <= cap:
+                  sys.exit(f"{name}: unexpected size")
+              data = json.loads(p.read_text("utf-8"), parse_constant=no_nan)
+              if name == "latest.json" and not data.get("generated_at"):
+                  sys.exit("latest.json: generated_at missing")
+          PY
+
+      # Only these two named files are published, as one parentless commit that
+      # replaces the branch, so history never grows. The token exists only here.
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pub="$RUNNER_TEMP/publish"
+          git init --quiet --initial-branch="$DATA_BRANCH" "$pub"
+          cp -- "$RUNNER_TEMP/out/latest.json" "$RUNNER_TEMP/out/history.json" "$pub/"
+          cd "$pub"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config credential.helper '!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f'
+          git add -- latest.json history.json
+          git commit --quiet -m 'Update hydroquebec data'
+          for attempt in 1 2 3; do
+            if git push --quiet --force "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "HEAD:refs/heads/$DATA_BRANCH"; then
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          echo '::error::Push failed after 3 attempts'
+          exit 1

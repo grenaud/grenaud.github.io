@@ -1,0 +1,186 @@
+:root {
+  /* Blue and white of the Quebec flag. */
+  --navy: #00246b; --blue: #003da5; --sky: #8fc4ff; --gold: #ffd23c; --land: #e2e4e8; --ink: #14233f; --muted: #56627a; --rule: #d6dbe4;
+  --hydro: #1f5fc4; --wind: #29a07f; --other: #d18f00; --thermal: #b5486b; --export: #008a72; --import: #c4472f;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #f3f5f9; color: var(--ink); font: 16px/1.5 "DIN Next", "Barlow", "Segoe UI", system-ui, sans-serif; }
+.top { background: var(--blue); color: #fff; padding: 14px 24px; }
+h1 { font-size: 24px; line-height: 1.2; margin: 0; font-weight: 600; }
+h2 { font-size: 20px; margin: 0 0 12px; font-weight: 600; }
+h3 { font-size: 16px; margin: 28px 0 8px; font-weight: 600; }
+h3 small { font-weight: 400; color: var(--muted); font-size: 14px; }
+main { max-width: 1440px; margin: 0 auto; }
+a { color: var(--blue); }
+:focus-visible { outline: 3px solid #4a90e8; outline-offset: 2px; }
+#map :focus:not(:focus-visible) { outline: none; } /* no box after a tap or a click */
+.notice { margin: 0; padding: 10px 24px; background: #fff3cd; border-bottom: 1px solid #e5cf8a; }
+
+.stage { position: relative; background: #fff; }
+#map { display: block; width: 100%; aspect-ratio: 2400 / 1575; overflow: hidden; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+#map.zoomed { cursor: grab; touch-action: none; }
+#map.dragging { cursor: grabbing; }
+.region { fill: var(--land); stroke: #fff; stroke-width: 1.2; vector-effect: non-scaling-stroke; }
+.region.home { fill: var(--blue); }
+.line { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+/* A blue edge that vanishes on Quebec and keeps the light lines visible on gray land. */
+.casing { stroke: var(--blue); }
+.line.ac { stroke: #fff; }
+.line.dc { stroke: var(--sky); }
+.line.cable { stroke-dasharray: 6 5; stroke-linecap: butt; }
+.line.off { opacity: .45; }
+.region-name { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; fill: #5d677b; text-anchor: middle; paint-order: stroke; stroke: var(--land); stroke-width: 3px; }
+.region-name.home { fill: #fff; stroke: none; font-size: 17px; }
+.sub { fill: #fff; stroke: var(--navy); stroke-width: 2; }
+.i-dam path, .i-gas path, .i-turbine path, .i-solar path, .i-leaf path { stroke-linejoin: round; stroke-linecap: round; }
+.i-dam .wall { fill: #f4f7fd; stroke: var(--navy); stroke-width: 1.6; }
+.i-dam .arch { fill: #8ea9d8; }
+.i-dam .fall { fill: #2a8cf0; }
+/* Two sets of drops that show in turn: changing the opacity is much cheaper than moving the dashes. */
+.i-dam .water { fill: none; stroke: #fff; stroke-width: 1.2; stroke-dasharray: 2.5 3; animation: fall var(--flow, 1.2s) steps(1) infinite; }
+.i-dam .late { stroke-dashoffset: -2.75; opacity: 0; animation-name: fall-late; }
+.i-dam .crest { fill: var(--gold); stroke: var(--navy); stroke-width: 1.4; }
+.i-dam .pool { fill: none; stroke: var(--sky); stroke-width: 2; }
+.i-turbine .mast, .i-turbine .blades path, .i-turbine .hub { fill: #fff; stroke: var(--navy); stroke-width: 2; paint-order: stroke; }
+.i-turbine .blades { animation: spin var(--spin, 8s) steps(36) infinite; /* steps: few redraws, to spare the battery */ }
+.i-gas .plant { fill: #f4f7fd; stroke: var(--thermal); stroke-width: 1.8; }
+.i-gas .door { fill: none; stroke: var(--thermal); stroke-width: 1.8; }
+.i-gas .puff { fill: #fff; stroke: #8791a5; stroke-width: .7; opacity: 0; }
+.gas-on .i-gas .puff { animation: puff 3s steps(24) infinite; }
+.i-solar .sun { fill: var(--gold); stroke: var(--navy); stroke-width: 1; }
+.i-solar .rays { fill: none; stroke: var(--gold); stroke-width: 1.8; }
+.i-solar .cells { fill: #2a6fe0; stroke: #fff; stroke-width: 1.2; }
+.i-leaf .leaf { fill: #58c08f; stroke: #fff; stroke-width: 1.2; }
+.i-leaf .vein { fill: none; stroke: #fff; stroke-width: 1.4; }
+.i-pylon { display: none; }
+.i-pylon path { fill: none; stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; paint-order: stroke; }
+.near .i-pylon { display: block; }
+.near .sub { display: none; }
+.i-beaver path, .i-beluga path { stroke-linejoin: round; stroke-linecap: round; }
+.i-beaver .fur { fill: #a5673f; stroke: #4a2a15; stroke-width: 1.2; }
+.i-beaver .tail { fill: #6b4430; stroke: #4a2a15; stroke-width: 1.2; }
+.i-beaver .scales { fill: none; stroke: #a5806a; stroke-width: .8; }
+.i-beaver .teeth { fill: #fff; stroke: #4a2a15; stroke-width: .7; }
+.i-beluga .body, .i-beluga .fin { fill: #f2f7fc; stroke: #4c6a94; stroke-width: 1.3; }
+.i-beluga .spout { fill: none; stroke: #4aa3f0; stroke-width: 1.6; }
+.i-beluga .smile { fill: none; stroke: #4c6a94; stroke-width: 1.1; }
+.eye { fill: #14233f; }
+.i-beluga { animation: swim 5s steps(12) infinite; }
+.critter:hover .i-beaver { animation: hop .5s ease-in-out infinite; }
+.arrow.push { animation: push 1.8s steps(6) infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fall { 50% { opacity: 0; } }
+@keyframes fall-late { 50% { opacity: 1; } }
+@keyframes puff { from { opacity: .95; transform: translate(0, 0); } to { opacity: 0; transform: translate(7px, -13px); } }
+@keyframes swim { 50% { transform: translateY(-4px) rotate(-5deg); } }
+@keyframes hop { 50% { transform: translateY(-4px); } }
+@keyframes push { 50% { transform: translateX(4px); } }
+.hit { fill: transparent; }
+.sub-name { font-size: 12px; fill: #fff; paint-order: stroke; stroke: var(--navy); stroke-width: 3px; stroke-linejoin: round; display: none; }
+.near .sub-name { display: block; }
+.detail { display: none; }
+.near .detail { display: block; }
+
+.tie rect { fill: #fff; fill-opacity: .94; stroke: #aab3c4; }
+.tie text { font-size: 13px; fill: var(--ink); }
+.tie .title { font-weight: 600; }
+.tie .leader { stroke: #7c879c; stroke-width: 1; fill: none; }
+
+.tie.old rect { stroke-dasharray: 3 3; }
+.tie.old text { fill: var(--muted); }
+.tie.old .arrow { fill: #8791a5; }
+.arrow { stroke: #fff; stroke-width: 1.5; stroke-linejoin: round; }
+.arrow.export { fill: var(--export); }
+.arrow.import { fill: var(--import); }
+.arrow.idle { fill: #8791a5; }
+
+.zoom { position: absolute; left: 16px; top: 16px; display: flex; gap: 6px; }
+.zoom button { font: inherit; font-size: 14px; min-width: 36px; height: 36px; padding: 0 10px; border: 1px solid #aab3c4; background: #fff; color: var(--ink); border-radius: 3px; cursor: pointer; }
+.zoom button:hover { background: #eaf0fb; }
+.zoom button:disabled { color: #9aa3b4; cursor: default; background: #fff; }
+.side { position: absolute; right: 16px; top: 16px; width: 280px; display: grid; gap: 10px; }
+.panel { padding: 14px 16px; border-radius: 3px; color: #fff; border: 1px solid rgba(255,255,255,.45); }
+.panel h2 { font-size: 15px; margin: 0 0 6px; }
+.panel h2 span { font-weight: 400; opacity: .85; font-size: 13px; }
+.panel dl + h2 { margin-top: 14px; }
+.now { background: var(--navy); }
+.legend { background: var(--blue); }
+.panel dl { margin: 0; }
+.panel dl div { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; line-height: 1.65; }
+.panel dt { white-space: nowrap; display: flex; align-items: center; gap: 7px; }
+.panel dt svg { width: 20px; height: 20px; flex: none; }
+.panel dd { margin: 0; color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.panel .old dd { color: #b9c8e6; font-weight: 400; }
+.panel .foot { margin: 8px 0 0; font-size: 12.5px; color: #d3def5; }
+.panel .sum { border-top: 1px solid rgba(255,255,255,.35); border-bottom: 1px solid rgba(255,255,255,.35); margin: 3px 0; padding: 3px 0; }
+.legend ul { list-style: none; margin: 0; padding: 0; font-size: 13.5px; }
+.legend li { display: flex; align-items: center; gap: 10px; min-height: 25px; }
+.legend svg { width: 28px; height: 20px; flex: none; overflow: visible; }
+.updated { position: absolute; right: 16px; bottom: 12px; margin: 0; font-size: 14px; background: rgba(255,255,255,.85); padding: 2px 8px; }
+
+.block { background: #fff; margin: 16px 0 0; padding: 24px; }
+.notes p { max-width: 80ch; margin: 0 0 12px; }
+.credits { font-size: 14px; color: var(--muted); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th { font-weight: 600; }
+tbody th { font-weight: 400; }
+.n { text-align: right; font-variant-numeric: tabular-nums; }
+#ties { max-width: 860px; }
+#ties td.quiet { color: var(--muted); }
+details { margin-top: 24px; }
+summary { cursor: pointer; }
+#hours { margin-top: 12px; font-size: 14px; }
+
+.range { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.range legend { float: left; font-weight: 600; margin-right: 6px; padding: 0; }
+.range input { accent-color: var(--blue); }
+.keys { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 6px; padding: 0; font-size: 14px; }
+.keys i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.keys i.stroke { height: 3px; width: 18px; vertical-align: 4px; }
+.chart svg { display: block; width: 100%; touch-action: pan-y; }
+.chart text { font-size: 12px; fill: var(--muted); }
+.grid { stroke: #e4e8ef; }
+.zero { stroke: #8791a5; }
+.cross { stroke: var(--ink); }
+.empty { color: var(--muted); padding: 24px 0; }
+#tip { position: fixed; z-index: 5; pointer-events: none; background: #fff; color: var(--ink); border: 1px solid #aab3c4; border-radius: 3px; box-shadow: 0 3px 12px rgba(0,20,60,.18); padding: 8px 11px; font-size: 13px; line-height: 1.45; max-width: 290px; }
+#tip b, #tip > span { display: block; }
+#tip b { font-weight: 600; }
+#tip div { display: flex; justify-content: space-between; gap: 16px; font-variant-numeric: tabular-nums; }
+
+.no-map #map, .no-map .zoom { display: none; }
+.no-map .side, .no-map .updated { position: static; width: auto; }
+
+@media (max-width: 1080px) {
+  .side { position: static; width: auto; grid-template-columns: 1fr 1fr; padding: 0; gap: 0; }
+  .panel { border-radius: 0; border: 0; }
+  .updated { position: static; text-align: right; padding: 8px 24px; }
+}
+@media (max-width: 700px) {
+  #map { aspect-ratio: 1; }
+  .side { grid-template-columns: 1fr; }
+  .top, .block { padding-left: 16px; padding-right: 16px; }
+  #ties th { white-space: normal; }
+  h1 { font-size: 21px; }
+  .region-name { font-size: 10px; letter-spacing: .04em; }
+  .region-name.home { font-size: 13px; }
+}
+@media (max-width: 480px) {
+  /* The last column (measured or scheduled) is also explained in the notes and shown in the labels. */
+  #ties th:nth-child(5), #ties td:nth-child(5) { display: none; }
+  #ties th, #ties td { padding-right: 10px; }
+  #ties td.quiet { white-space: normal; }
+}
+@media (max-width: 900px) {
+  /* The buttons get their own row, so that they do not cover the dams of the James Bay area. */
+  .zoom { position: static; flex-wrap: wrap; padding: 8px 12px; border-bottom: 1px solid var(--rule); }
+  .zoom button { min-width: 42px; height: 42px; }
+  .region-name.minor { display: none; }
+  .near .region-name.minor { display: block; }
+}
+.still * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
