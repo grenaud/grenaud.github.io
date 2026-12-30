@@ -2,9 +2,9 @@ name: Update hydroquebec data
 
 on:
   schedule:
-    # Off the top of the hour, where GitHub documents delays and dropped runs.
-    # UTC; minutes are the same in Montreal, so no timezone is needed.
-    - cron: '13,43 * * * *'
+    # The goal is new data every 30 minutes. GitHub skips many scheduled runs (one
+    # ran in the first 10 hours at two per hour), so this asks more often.
+    - cron: '4-59/10 * * * *'
   workflow_dispatch:
 
 # Everything not listed here is "none".
